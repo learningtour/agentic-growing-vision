@@ -70,3 +70,5 @@ Bewijsmap: `gauntlet/resultaten/ronde_2`
 **Reparatie na ronde 2:**
 - Poort 5 en 7 zijn nu PASS (volgorde/groeimaat en de PDF-tekstcontrole). Poort 5 faalt alleen nog op "elk beeld heeft Jev-uitkomsten", wat dezelfde oorzaak heeft als poort 3/4/9.
 - Poort 3/4/9: onveranderd geblokkeerd door het netwerkbeleid (`api.typesafe.ai` → 403 op de egress-proxy). Geen code-wijziging mogelijk die dit binnen de spelregels oplost. Volgende ronde pas zinvol nadat het domein is toegestaan; identieke herhalingen zonder wijziging voegen geen bewijs toe.
+
+**Hercontrole 24-09-2026 22:04 UTC:** `api.typesafe.ai` en `docs.typesafe.ai` nog steeds geblokkeerd (403 op CONNECT van de egress-proxy). Geen nieuwe ronde gedraaid: zonder wijziging zou ronde 3 identiek zijn aan ronde 2. Laatste automatische hercontrole gepland over drie uur; daarna moet de gauntlet handmatig opnieuw worden gestart nadat het domein is toegestaan (`python gauntlet/run_gauntlet.py`).
