@@ -1,0 +1,27 @@
+{# Eenvoudige kasplattegrond als SVG: kappen naast elkaar, rijen als kolommen binnen een kap, vakken als rijen. #}
+{% macro plattegrond(kas, posities, gekozen) %}
+{% set kap_b = 220 %}{% set vak_h = 44 %}{% set marge = 30 %}
+{% set breedte = marge * 2 + kas.aantal_kappen * (kap_b + 20) %}
+{% set hoogte = marge * 2 + kas.vakken_per_rij * vak_h + 40 %}
+<svg class="plattegrond" viewBox="0 0 {{ breedte }} {{ hoogte }}" role="img" aria-label="Kasplattegrond">
+  {% for kap in range(1, kas.aantal_kappen + 1) %}
+    {% set x0 = marge + (kap - 1) * (kap_b + 20) %}
+    <rect x="{{ x0 }}" y="{{ marge }}" width="{{ kap_b }}" height="{{ kas.vakken_per_rij * vak_h }}" class="kap"/>
+    <text x="{{ x0 + kap_b / 2 }}" y="{{ marge - 8 }}" class="kaptekst">Kap {{ kap }}</text>
+    {% for vak in range(1, kas.vakken_per_rij + 1) %}
+      <line x1="{{ x0 }}" y1="{{ marge + vak * vak_h }}" x2="{{ x0 + kap_b }}" y2="{{ marge + vak * vak_h }}" class="vaklijn"/>
+      <text x="{{ x0 + 4 }}" y="{{ marge + (vak - 1) * vak_h + 12 }}" class="vaktekst">vak {{ vak }}</text>
+    {% endfor %}
+    <text x="{{ x0 + kap_b / 2 }}" y="{{ marge + kas.vakken_per_rij * vak_h + 16 }}" class="vaktekst">rij 1 … rij {{ kas.rijen_per_kap }}</text>
+    {% for p in posities if p.kap == kap %}
+      {% set px = x0 + ((p.rij - 0.5) / kas.rijen_per_kap) * kap_b %}
+      {% set py = marge + (p.vak - 0.5) * vak_h %}
+      <a href="{{ url_for('kasscan.dossier_pagina', plant_id=p.plant_id) }}">
+        <circle cx="{{ px }}" cy="{{ py }}" r="{{ 9 if p.plant_id == gekozen else 6 }}" class="plant status-{{ (p.status or 'onbekend')|replace(' ', '-') }} {% if p.plant_id == gekozen %}gekozen{% endif %}" data-positie="{{ p.code }}" data-plant-id="{{ p.plant_id }}">
+          <title>{{ p.naam }} · {{ p.code }} · {{ p.gezondheid or 'gezondheid onbekend' }}</title>
+        </circle>
+      </a>
+    {% endfor %}
+  {% endfor %}
+</svg>
+{% endmacro %}

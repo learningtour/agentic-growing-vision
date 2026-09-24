@@ -1,0 +1,7 @@
+{% extends "basis.html" %}
+{% block titel %}{{ titel }}{% endblock %}
+{% block inhoud %}
+<h1>{{ titel }}</h1>
+<p class="melding fout">{{ melding }}</p>
+<p><a href="{{ url_for('kasscan.index') }}">Terug naar het overzicht</a></p>
+{% endblock %}

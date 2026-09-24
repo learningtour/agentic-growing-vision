@@ -1,0 +1,62 @@
+{
+  "status=AI-beoordeling+mislukt": {
+    "verwacht": [
+      "aubergine-1-984c27",
+      "gerbera-1-f75860",
+      "kasrondgang-c5dccd",
+      "kasrondgang-kort-d648ef",
+      "komkommer-1-6b6c7a",
+      "paprika-1-2527d2",
+      "plant-met-marker-bc333f",
+      "tomaat-a-250b44",
+      "tomaat-b-a48aaf"
+    ],
+    "api": [
+      "aubergine-1-984c27",
+      "gerbera-1-f75860",
+      "kasrondgang-c5dccd",
+      "kasrondgang-kort-d648ef",
+      "komkommer-1-6b6c7a",
+      "paprika-1-2527d2",
+      "plant-met-marker-bc333f",
+      "tomaat-a-250b44",
+      "tomaat-b-a48aaf"
+    ],
+    "html": [
+      "aubergine-1-984c27",
+      "gerbera-1-f75860",
+      "kasrondgang-c5dccd",
+      "kasrondgang-kort-d648ef",
+      "komkommer-1-6b6c7a",
+      "paprika-1-2527d2",
+      "plant-met-marker-bc333f",
+      "tomaat-a-250b44",
+      "tomaat-b-a48aaf"
+    ]
+  },
+  "locatie=KAP2": {
+    "verwacht": [
+      "gerbera-1-f75860",
+      "plant-met-marker-bc333f"
+    ],
+    "api": [
+      "gerbera-1-f75860",
+      "plant-met-marker-bc333f"
+    ],
+    "html": [
+      "gerbera-1-f75860",
+      "plant-met-marker-bc333f"
+    ]
+  },
+  "locatie=KAP1-RIJ3-VAK2": {
+    "verwacht": [
+      "tomaat-a-250b44"
+    ],
+    "api": [
+      "tomaat-a-250b44"
+    ],
+    "html": [
+      "tomaat-a-250b44"
+    ]
+  }
+}

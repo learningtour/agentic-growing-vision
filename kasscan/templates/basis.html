@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titel %}KasScan{% endblock %} · KasScan</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='stijl.css') }}">
+</head>
+<body>
+<header class="kop">
+  <a class="logo" href="{{ url_for('kasscan.index') }}">🌱 KasScan</a>
+  <nav>
+    <a href="{{ url_for('kasscan.inladen_pagina') }}">Inladen</a>
+    <a href="{{ url_for('kasscan.wachtrij_pagina') }}">Wachtrij</a>
+    <a href="{{ url_for('kasscan.dossiers_pagina') }}">Dossiers</a>
+    <a href="{{ url_for('kasscan.plattegrond') }}">Plattegrond</a>
+    <a href="{{ url_for('kasscan.markers_pagina') }}">Markers</a>
+  </nav>
+</header>
+<main class="inhoud">
+  {% with meldingen = get_flashed_messages(with_categories=true) %}
+    {% if meldingen %}
+      <ul class="meldingen">
+        {% for soort, tekst in meldingen %}<li class="melding {{ soort }}">{{ tekst }}</li>{% endfor %}
+      </ul>
+    {% endif %}
+  {% endwith %}
+  {% block inhoud %}{% endblock %}
+</main>
+<footer class="voet">KasScan · beeldanalyse voor de glastuinbouw · AI-beslissingen via Jev (TypeSafe AI)</footer>
+</body>
+</html>

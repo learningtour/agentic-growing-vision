@@ -1,0 +1,809 @@
+{
+  "plant_id": "tomaat-a-ae3aa5",
+  "naam": "Tomaat A",
+  "aangemaakt": "2026-09-24T21:13:27",
+  "bijgewerkt": "2026-09-24T21:13:35",
+  "soort": null,
+  "soort_betrouwbaarheid": null,
+  "status": "AI-beoordeling mislukt",
+  "gezondheid": null,
+  "positie": {
+    "code": "KAP1-RIJ3-VAK2",
+    "kap": 1,
+    "rij": 3,
+    "vak": 2,
+    "bron": "gps"
+  },
+  "tijdlijn": [
+    {
+      "beeld_id": "cfec28f05c",
+      "bestandsnaam": "tomaat_gezond_dag1.jpg",
+      "bron": "foto",
+      "video_tijd_s": null,
+      "datum_analyse": "2026-09-24T21:13:30",
+      "datum_opname": "2026-09-01T09:30:00",
+      "status": "AI-beoordeling mislukt",
+      "meldingen": [
+        "Geen positiemarker herkend in het beeld. Positie grof bepaald uit EXIF-GPS (nauwkeurigheid enkele meters).",
+        "Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding."
+      ],
+      "mediapad": "tomaat-a-ae3aa5/cfec28f05c.jpg",
+      "exif": {
+        "datum_opname": "2026-09-01T09:30:00",
+        "camera": "KasScan Testcamera",
+        "gps": {
+          "lat": 52.000136,
+          "lon": 4.500018
+        },
+        "exif_aanwezig": true
+      },
+      "positie": {
+        "code": "KAP1-RIJ3-VAK2",
+        "kap": 1,
+        "rij": 3,
+        "vak": 2,
+        "bron": "gps",
+        "gps": {
+          "lat": 52.000136,
+          "lon": 4.500018
+        },
+        "markers": [],
+        "melding": "Geen positiemarker herkend in het beeld. Positie grof bepaald uit EXIF-GPS (nauwkeurigheid enkele meters).",
+        "gps_plattegrond": {
+          "x_m": 1.2,
+          "y_m": 15.0,
+          "binnen_plattegrond": true,
+          "kap": 1,
+          "rij": 3,
+          "vak": 2,
+          "code": "KAP1-RIJ3-VAK2"
+        }
+      },
+      "state": {
+        "beeld": {
+          "breedte_px": 640,
+          "hoogte_px": 480,
+          "gem_helderheid": 97.8
+        },
+        "plant": {
+          "bedekking": 0.0751,
+          "bbox": {
+            "x": 0.325,
+            "y": 0.3,
+            "breedte": 0.339,
+            "hoogte": 0.421
+          },
+          "gem_tint": 56.9,
+          "gem_verzadiging": 180.1,
+          "gem_helderheid": 145.6,
+          "donkergroen_aandeel": 0.0497
+        },
+        "kleuren_totaal": {
+          "groen": 0.0743,
+          "geel": 0.0,
+          "oranje": 0.0,
+          "rood": 0.0019,
+          "roze": 0.0,
+          "paars": 0.0,
+          "bruin": 0.9231,
+          "wit_grijs": 0.0,
+          "donker": 0.0
+        },
+        "kleuren_in_plant": {
+          "groen": 0.9536,
+          "geel": 0.0,
+          "bruin": 0.0421,
+          "wit_grijs": 0.0
+        },
+        "zones": [
+          {
+            "zone": "rij1_kolom1",
+            "groen": 0.0,
+            "geel": 0.0,
+            "bruin": 0.9979,
+            "wit_grijs": 0.0,
+            "gem_tint": 12.9,
+            "gem_verzadiging": 94.7,
+            "gem_helderheid": 99.0
+          },
+          {
+            "zone": "rij1_kolom2",
+            "groen": 0.0136,
+            "geel": 0.0,
+            "bruin": 0.9842,
+            "wit_grijs": 0.0,
+            "gem_tint": 13.5,
+            "gem_verzadiging": 95.7,
+            "gem_helderheid": 99.5
+          },
+          {
+            "zone": "rij1_kolom3",
+            "groen": 0.0,
+            "geel": 0.0,
+            "bruin": 0.9985,
+            "wit_grijs": 0.0,
+            "gem_tint": 12.9,
+            "gem_verzadiging": 94.7,
+            "gem_helderheid": 99.0
+          },
+          {
+            "zone": "rij2_kolom1",
+            "groen": 0.0006,
+            "geel": 0.0,
+            "bruin": 0.9968,
+            "wit_grijs": 0.0,
+            "gem_tint": 12.9,
+            "gem_verzadiging": 94.9,
+            "gem_helderheid": 94.0
+          },
+          {
+            "zone": "rij2_kolom2",
+            "groen": 0.6323,
+            "geel": 0.0,
+            "bruin": 0.3615,
+            "wit_grijs": 0.0,
+            "gem_tint": 41.2,
+            "gem_verzadiging": 149.8,
+            "gem_helderheid": 127.3
+          },
+          {
+            "zone": "rij2_kolom3",
+            "groen": 0.0,
+            "geel": 0.0,
+            "bruin": 0.9978,
+            "wit_grijs": 0.0,
+            "gem_tint": 12.8,
+            "gem_verzadiging": 94.9,
+            "gem_helderheid": 94.0
+          },
+          {
+            "zone": "rij3_kolom1",
+            "groen": 0.0,
+            "geel": 0.0,
+            "bruin": 0.9983,
+            "wit_grijs": 0.0,
+            "gem_tint": 12.9,
+            "gem_verzadiging": 94.8,
+            "gem_helderheid": 88.9
+          },
+          {
+            "zone": "rij3_kolom2",
+            "groen": 0.0235,
+            "geel": 0.0,
+            "bruin": 0.9735,
+            "wit_grijs": 0.0,
+            "gem_tint": 14.0,
+            "gem_verzadiging": 96.9,
+            "gem_helderheid": 90.0
+          },
+          {
+            "zone": "rij3_kolom3",
+            "groen": 0.0,
+            "geel": 0.0,
+            "bruin": 0.9981,
+            "wit_grijs": 0.0,
+            "gem_tint": 12.9,
+            "gem_verzadiging": 94.8,
+            "gem_helderheid": 88.8
+          }
+        ],
+        "vlekken": {
+          "geel": {
+            "aantal": 0,
+            "aandeel_van_blad": 0.0,
+            "gem_rondheid": 0.0,
+            "grootste_aandeel_van_blad": 0.0
+          },
+          "bruin": {
+            "aantal": 0,
+            "aandeel_van_blad": 0.0,
+            "gem_rondheid": 0.0,
+            "grootste_aandeel_van_blad": 0.0
+          },
+          "wit_grijs": {
+            "aantal": 0,
+            "aandeel_van_blad": 0.0,
+            "gem_rondheid": 0.0,
+            "grootste_aandeel_van_blad": 0.0
+          }
+        },
+        "vruchten_bloemen": {
+          "rood": {
+            "aantal": 0,
+            "opp_aandeel": 0.0,
+            "gem_rondheid": 0.0,
+            "gem_langwerpigheid": 0.0,
+            "grootste_aandeel": 0.0
+          },
+          "oranje": {
+            "aantal": 0,
+            "opp_aandeel": 0.0,
+            "gem_rondheid": 0.0,
+            "gem_langwerpigheid": 0.0,
+            "grootste_aandeel": 0.0
+          },
+          "paars": {
+            "aantal": 0,
+            "opp_aandeel": 0.0,
+            "gem_rondheid": 0.0,
+            "gem_langwerpigheid": 0.0,
+            "grootste_aandeel": 0.0
+          },
+          "roze": {
+            "aantal": 0,
+            "opp_aandeel": 0.0,
+            "gem_rondheid": 0.0,
+            "gem_langwerpigheid": 0.0,
+            "grootste_aandeel": 0.0
+          }
+        },
+        "langwerpige_donkergroene_structuren": {
+          "aantal": 0
+        },
+        "bladvorm": {
+          "aantal_bladsegmenten": 1,
+          "gem_soliditeit": 0.758,
+          "gem_extent": 0.528,
+          "gem_aspect": 1.08,
+          "gem_kartelindex": 1.493
+        },
+        "textuur": {
+          "laplace_variantie": 262.3,
+          "lokale_spreiding": 6.98,
+          "randdichtheid": 0.1192
+        },
+        "samenvatting": "Groene plantbedekking 8% van het beeld. Geen verkleuringen of vlekken gedetecteerd.",
+        "groei_tov_eerder": {
+          "eerder_beeld_beschikbaar": true,
+          "dagen_sinds_eerder_beeld": -7.0,
+          "bedekking_eerder": 0.126,
+          "bedekking_nu": 0.0751,
+          "bedekking_verhouding": 0.596,
+          "hoogte_verhouding": 0.757
+        },
+        "context": {
+          "datum_opname": "2026-09-01T09:30:00",
+          "bron": "foto",
+          "positie": {
+            "code": "KAP1-RIJ3-VAK2",
+            "bron": "gps"
+          },
+          "gewashistorie": [],
+          "aantal_eerdere_beelden": 1
+        }
+      },
+      "jev": {
+        "fout": "Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.",
+        "soort": "verbinding",
+        "oorzaak": "Connection error: 403 Forbidden",
+        "model": "jev-1.13.0"
+      },
+      "advies": null
+    },
+    {
+      "beeld_id": "bfbb183451",
+      "bestandsnaam": "tomaat_gezond_dag2.jpg",
+      "bron": "foto",
+      "video_tijd_s": null,
+      "datum_analyse": "2026-09-24T21:13:27",
+      "datum_opname": "2026-09-08T09:30:00",
+      "status": "AI-beoordeling mislukt",
+      "meldingen": [
+        "Geen positiemarker herkend in het beeld. Positie grof bepaald uit EXIF-GPS (nauwkeurigheid enkele meters).",
+        "Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding."
+      ],
+      "mediapad": "tomaat-a-ae3aa5/bfbb183451.jpg",
+      "exif": {
+        "datum_opname": "2026-09-08T09:30:00",
+        "camera": "KasScan Testcamera",
+        "gps": {
+          "lat": 52.000136,
+          "lon": 4.500018
+        },
+        "exif_aanwezig": true
+      },
+      "positie": {
+        "code": "KAP1-RIJ3-VAK2",
+        "kap": 1,
+        "rij": 3,
+        "vak": 2,
+        "bron": "gps",
+        "gps": {
+          "lat": 52.000136,
+          "lon": 4.500018
+        },
+        "markers": [],
+        "melding": "Geen positiemarker herkend in het beeld. Positie grof bepaald uit EXIF-GPS (nauwkeurigheid enkele meters).",
+        "gps_plattegrond": {
+          "x_m": 1.2,
+          "y_m": 15.0,
+          "binnen_plattegrond": true,
+          "kap": 1,
+          "rij": 3,
+          "vak": 2,
+          "code": "KAP1-RIJ3-VAK2"
+        }
+      },
+      "state": {
+        "beeld": {
+          "breedte_px": 640,
+          "hoogte_px": 480,
+          "gem_helderheid": 100.2
+        },
+        "plant": {
+          "bedekking": 0.126,
+          "bbox": {
+            "x": 0.305,
+            "y": 0.24,
+            "breedte": 0.441,
+            "hoogte": 0.556
+          },
+          "gem_tint": 57.3,
+          "gem_verzadiging": 182.0,
+          "gem_helderheid": 143.7,
+          "donkergroen_aandeel": 0.0432
+        },
+        "kleuren_totaal": {
+          "groen": 0.1252,
+          "geel": 0.0,
+          "oranje": 0.0,
+          "rood": 0.0022,
+          "roze": 0.0,
+          "paars": 0.0,
+          "bruin": 0.8721,
+          "wit_grijs": 0.0,
+          "donker": 0.0
+        },
+        "kleuren_in_plant": {
+          "groen": 0.9655,
+          "geel": 0.0,
+          "bruin": 0.031,
+          "wit_grijs": 0.0
+        },
+        "zones": [
+          {
+            "zone": "rij1_kolom1",
+            "groen": 0.0,
+            "geel": 0.0,
+            "bruin": 0.9988,
+            "wit_grijs": 0.0,
+            "gem_tint": 12.8,
+            "gem_verzadiging": 95.1,
+            "gem_helderheid": 99.2
+          },
+          {
+            "zone": "rij1_kolom2",
+            "groen": 0.0964,
+            "geel": 0.0,
+            "bruin": 0.8994,
+            "wit_grijs": 0.0,
+            "gem_tint": 17.0,
+            "gem_verzadiging": 102.4,
+            "gem_helderheid": 103.5
+          },
+          {
+            "zone": "rij1_kolom3",
+            "groen": 0.0,
+            "geel": 0.0,
+            "bruin": 0.9978,
+            "wit_grijs": 0.0,
+            "gem_tint": 12.9,
+            "gem_verzadiging": 94.9,
+            "gem_helderheid": 99.1
+          },
+          {
+            "zone": "rij2_kolom1",
+            "groen": 0.0102,
+            "geel": 0.0,
+            "bruin": 0.9871,
+            "wit_grijs": 0.0,
+            "gem_tint": 13.2,
+            "gem_verzadiging": 95.5,
+            "gem_helderheid": 94.5
+          },
+          {
+            "zone": "rij2_kolom2",
+            "groen": 0.8752,
+            "geel": 0.0,
+            "bruin": 0.1211,
+            "wit_grijs": 0.0,
+            "gem_tint": 52.5,
+            "gem_verzadiging": 173.3,
+            "gem_helderheid": 138.3
+          },
+          {
+            "zone": "rij2_kolom3",
+            "groen": 0.0802,
+            "geel": 0.0,
+            "bruin": 0.9168,
+            "wit_grijs": 0.0,
+            "gem_tint": 16.4,
+            "gem_verzadiging": 101.8,
+            "gem_helderheid": 97.3
+          },
+          {
+            "zone": "rij3_kolom1",
+            "groen": 0.0,
+            "geel": 0.0,
+            "bruin": 0.9992,
+            "wit_grijs": 0.0,
+            "gem_tint": 13.0,
+            "gem_verzadiging": 95.3,
+            "gem_helderheid": 88.9
+          },
+          {
+            "zone": "rij3_kolom2",
+            "groen": 0.0661,
+            "geel": 0.0,
+            "bruin": 0.9295,
+            "wit_grijs": 0.0,
+            "gem_tint": 15.8,
+            "gem_verzadiging": 100.1,
+            "gem_helderheid": 92.6
+          },
+          {
+            "zone": "rij3_kolom3",
+            "groen": 0.0001,
+            "geel": 0.0,
+            "bruin": 0.998,
+            "wit_grijs": 0.0,
+            "gem_tint": 12.9,
+            "gem_verzadiging": 94.8,
+            "gem_helderheid": 88.9
+          }
+        ],
+        "vlekken": {
+          "geel": {
+            "aantal": 0,
+            "aandeel_van_blad": 0.0,
+            "gem_rondheid": 0.0,
+            "grootste_aandeel_van_blad": 0.0
+          },
+          "bruin": {
+            "aantal": 1,
+            "aandeel_van_blad": 0.0032,
+            "gem_rondheid": 0.445,
+            "grootste_aandeel_van_blad": 0.0032
+          },
+          "wit_grijs": {
+            "aantal": 0,
+            "aandeel_van_blad": 0.0,
+            "gem_rondheid": 0.0,
+            "grootste_aandeel_van_blad": 0.0
+          }
+        },
+        "vruchten_bloemen": {
+          "rood": {
+            "aantal": 0,
+            "opp_aandeel": 0.0,
+            "gem_rondheid": 0.0,
+            "gem_langwerpigheid": 0.0,
+            "grootste_aandeel": 0.0
+          },
+          "oranje": {
+            "aantal": 0,
+            "opp_aandeel": 0.0,
+            "gem_rondheid": 0.0,
+            "gem_langwerpigheid": 0.0,
+            "grootste_aandeel": 0.0
+          },
+          "paars": {
+            "aantal": 0,
+            "opp_aandeel": 0.0,
+            "gem_rondheid": 0.0,
+            "gem_langwerpigheid": 0.0,
+            "grootste_aandeel": 0.0
+          },
+          "roze": {
+            "aantal": 0,
+            "opp_aandeel": 0.0,
+            "gem_rondheid": 0.0,
+            "gem_langwerpigheid": 0.0,
+            "grootste_aandeel": 0.0
+          }
+        },
+        "langwerpige_donkergroene_structuren": {
+          "aantal": 0
+        },
+        "bladvorm": {
+          "aantal_bladsegmenten": 1,
+          "gem_soliditeit": 0.769,
+          "gem_extent": 0.567,
+          "gem_aspect": 1.18,
+          "gem_kartelindex": 1.604
+        },
+        "textuur": {
+          "laplace_variantie": 219.4,
+          "lokale_spreiding": 5.99,
+          "randdichtheid": 0.0868
+        },
+        "samenvatting": "Groene plantbedekking 13% van het beeld. 1 bruine vlek(ken), 0.3% van het blad.",
+        "groei_tov_eerder": {
+          "eerder_beeld_beschikbaar": false
+        },
+        "context": {
+          "datum_opname": "2026-09-08T09:30:00",
+          "bron": "foto",
+          "positie": {
+            "code": "KAP1-RIJ3-VAK2",
+            "bron": "gps"
+          },
+          "gewashistorie": [],
+          "aantal_eerdere_beelden": 0
+        }
+      },
+      "jev": {
+        "fout": "Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.",
+        "soort": "verbinding",
+        "oorzaak": "Connection error: 403 Forbidden",
+        "model": "jev-1.13.0"
+      },
+      "advies": null
+    },
+    {
+      "beeld_id": "f7023ccd14",
+      "bestandsnaam": "tomaat_gezond_dag3.jpg",
+      "bron": "foto",
+      "video_tijd_s": null,
+      "datum_analyse": "2026-09-24T21:13:34",
+      "datum_opname": "2026-09-15T09:30:00",
+      "status": "AI-beoordeling mislukt",
+      "meldingen": [
+        "Geen positiemarker herkend in het beeld. Positie grof bepaald uit EXIF-GPS (nauwkeurigheid enkele meters).",
+        "Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding."
+      ],
+      "mediapad": "tomaat-a-ae3aa5/f7023ccd14.jpg",
+      "exif": {
+        "datum_opname": "2026-09-15T09:30:00",
+        "camera": "KasScan Testcamera",
+        "gps": {
+          "lat": 52.000136,
+          "lon": 4.500018
+        },
+        "exif_aanwezig": true
+      },
+      "positie": {
+        "code": "KAP1-RIJ3-VAK2",
+        "kap": 1,
+        "rij": 3,
+        "vak": 2,
+        "bron": "gps",
+        "gps": {
+          "lat": 52.000136,
+          "lon": 4.500018
+        },
+        "markers": [],
+        "melding": "Geen positiemarker herkend in het beeld. Positie grof bepaald uit EXIF-GPS (nauwkeurigheid enkele meters).",
+        "gps_plattegrond": {
+          "x_m": 1.2,
+          "y_m": 15.0,
+          "binnen_plattegrond": true,
+          "kap": 1,
+          "rij": 3,
+          "vak": 2,
+          "code": "KAP1-RIJ3-VAK2"
+        }
+      },
+      "state": {
+        "beeld": {
+          "breedte_px": 640,
+          "hoogte_px": 480,
+          "gem_helderheid": 103.5
+        },
+        "plant": {
+          "bedekking": 0.1614,
+          "bbox": {
+            "x": 0.256,
+            "y": 0.156,
+            "breedte": 0.48,
+            "hoogte": 0.667
+          },
+          "gem_tint": 57.3,
+          "gem_verzadiging": 182.1,
+          "gem_helderheid": 144.4,
+          "donkergroen_aandeel": 0.041
+        },
+        "kleuren_totaal": {
+          "groen": 0.1605,
+          "geel": 0.0002,
+          "oranje": 0.0007,
+          "rood": 0.0141,
+          "roze": 0.0,
+          "paars": 0.0,
+          "bruin": 0.824,
+          "wit_grijs": 0.0,
+          "donker": 0.0
+        },
+        "kleuren_in_plant": {
+          "groen": 0.9144,
+          "geel": 0.001,
+          "bruin": 0.029,
+          "wit_grijs": 0.0
+        },
+        "zones": [
+          {
+            "zone": "rij1_kolom1",
+            "groen": 0.0086,
+            "geel": 0.0,
+            "bruin": 0.9892,
+            "wit_grijs": 0.0,
+            "gem_tint": 13.3,
+            "gem_verzadiging": 95.5,
+            "gem_helderheid": 99.3
+          },
+          {
+            "zone": "rij1_kolom2",
+            "groen": 0.2215,
+            "geel": 0.0,
+            "bruin": 0.7734,
+            "wit_grijs": 0.0,
+            "gem_tint": 22.6,
+            "gem_verzadiging": 113.1,
+            "gem_helderheid": 110.1
+          },
+          {
+            "zone": "rij1_kolom3",
+            "groen": 0.0221,
+            "geel": 0.0,
+            "bruin": 0.9755,
+            "wit_grijs": 0.0,
+            "gem_tint": 13.9,
+            "gem_verzadiging": 96.7,
+            "gem_helderheid": 99.9
+          },
+          {
+            "zone": "rij2_kolom1",
+            "groen": 0.0939,
+            "geel": 0.0,
+            "bruin": 0.9031,
+            "wit_grijs": 0.0,
+            "gem_tint": 17.1,
+            "gem_verzadiging": 102.9,
+            "gem_helderheid": 98.9
+          },
+          {
+            "zone": "rij2_kolom2",
+            "groen": 0.8464,
+            "geel": 0.0016,
+            "bruin": 0.0388,
+            "wit_grijs": 0.0,
+            "gem_tint": 51.8,
+            "gem_verzadiging": 185.4,
+            "gem_helderheid": 149.7
+          },
+          {
+            "zone": "rij2_kolom3",
+            "groen": 0.0599,
+            "geel": 0.0,
+            "bruin": 0.937,
+            "wit_grijs": 0.0,
+            "gem_tint": 15.6,
+            "gem_verzadiging": 99.9,
+            "gem_helderheid": 96.7
+          },
+          {
+            "zone": "rij3_kolom1",
+            "groen": 0.0001,
+            "geel": 0.0,
+            "bruin": 0.9981,
+            "wit_grijs": 0.0,
+            "gem_tint": 12.9,
+            "gem_verzadiging": 95.0,
+            "gem_helderheid": 88.9
+          },
+          {
+            "zone": "rij3_kolom2",
+            "groen": 0.1941,
+            "geel": 0.0,
+            "bruin": 0.8012,
+            "wit_grijs": 0.0,
+            "gem_tint": 21.4,
+            "gem_verzadiging": 111.2,
+            "gem_helderheid": 99.2
+          },
+          {
+            "zone": "rij3_kolom3",
+            "groen": 0.0,
+            "geel": 0.0,
+            "bruin": 0.9978,
+            "wit_grijs": 0.0,
+            "gem_tint": 12.9,
+            "gem_verzadiging": 94.9,
+            "gem_helderheid": 88.8
+          }
+        ],
+        "vlekken": {
+          "geel": {
+            "aantal": 0,
+            "aandeel_van_blad": 0.0,
+            "gem_rondheid": 0.0,
+            "grootste_aandeel_van_blad": 0.0
+          },
+          "bruin": {
+            "aantal": 1,
+            "aandeel_van_blad": 0.0049,
+            "gem_rondheid": 0.475,
+            "grootste_aandeel_van_blad": 0.0049
+          },
+          "wit_grijs": {
+            "aantal": 0,
+            "aandeel_van_blad": 0.0,
+            "gem_rondheid": 0.0,
+            "grootste_aandeel_van_blad": 0.0
+          }
+        },
+        "vruchten_bloemen": {
+          "rood": {
+            "aantal": 4,
+            "opp_aandeel": 0.0121,
+            "gem_rondheid": 0.884,
+            "gem_langwerpigheid": 1.02,
+            "grootste_aandeel": 0.0032
+          },
+          "oranje": {
+            "aantal": 0,
+            "opp_aandeel": 0.0,
+            "gem_rondheid": 0.0,
+            "gem_langwerpigheid": 0.0,
+            "grootste_aandeel": 0.0
+          },
+          "paars": {
+            "aantal": 0,
+            "opp_aandeel": 0.0,
+            "gem_rondheid": 0.0,
+            "gem_langwerpigheid": 0.0,
+            "grootste_aandeel": 0.0
+          },
+          "roze": {
+            "aantal": 0,
+            "opp_aandeel": 0.0,
+            "gem_rondheid": 0.0,
+            "gem_langwerpigheid": 0.0,
+            "grootste_aandeel": 0.0
+          }
+        },
+        "langwerpige_donkergroene_structuren": {
+          "aantal": 0
+        },
+        "bladvorm": {
+          "aantal_bladsegmenten": 1,
+          "gem_soliditeit": 0.749,
+          "gem_extent": 0.533,
+          "gem_aspect": 1.05,
+          "gem_kartelindex": 1.691
+        },
+        "textuur": {
+          "laplace_variantie": 212.2,
+          "lokale_spreiding": 5.68,
+          "randdichtheid": 0.0814
+        },
+        "samenvatting": "Groene plantbedekking 16% van het beeld. 1 bruine vlek(ken), 0.5% van het blad. 4 rood object(en), rondheid 0.88, 1.2% van het beeld.",
+        "groei_tov_eerder": {
+          "eerder_beeld_beschikbaar": true,
+          "dagen_sinds_eerder_beeld": 7.0,
+          "bedekking_eerder": 0.126,
+          "bedekking_nu": 0.1614,
+          "bedekking_verhouding": 1.281,
+          "hoogte_verhouding": 1.2
+        },
+        "context": {
+          "datum_opname": "2026-09-15T09:30:00",
+          "bron": "foto",
+          "positie": {
+            "code": "KAP1-RIJ3-VAK2",
+            "bron": "gps"
+          },
+          "gewashistorie": [],
+          "aantal_eerdere_beelden": 2
+        }
+      },
+      "jev": {
+        "fout": "Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.",
+        "soort": "verbinding",
+        "oorzaak": "Connection error: 403 Forbidden",
+        "model": "jev-1.13.0"
+      },
+      "advies": null
+    }
+  ]
+}

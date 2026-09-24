@@ -1,0 +1,193 @@
+[
+  {
+    "poort": 1,
+    "naam": "Inladen",
+    "pass": true,
+    "fouten": [],
+    "bewijs": [
+      "OK: tomaat_gezond_dag1.jpg (.jpg) geaccepteerd als foto: 1 wachtrij-item",
+      "OK: tomaat_gezond_dag2.jpg (.jpg) geaccepteerd als foto: 1 wachtrij-item",
+      "OK: tomaat_gezond_dag3.jpg (.jpg) geaccepteerd als foto: 1 wachtrij-item",
+      "OK: tomaat_gele_vlekken.jpg (.jpg) geaccepteerd als foto: 1 wachtrij-item",
+      "OK: komkommer_meeldauw.png (.png) geaccepteerd als foto: 1 wachtrij-item",
+      "OK: paprika_bruine_necrose.jpg (.jpg) geaccepteerd als foto: 1 wachtrij-item",
+      "OK: aubergine_klein.heic (.heic) geaccepteerd als foto: 1 wachtrij-item",
+      "OK: gerbera_bloem.jpg (.jpg) geaccepteerd als foto: 1 wachtrij-item",
+      "OK: plant_met_marker.jpg (.jpg) geaccepteerd als foto: 1 wachtrij-item",
+      "OK: kasrondgang.mp4: 4 frames geëxtraheerd (verwacht 4, 1 per seconde), alle framebestanden bestaan",
+      "OK: kasrondgang_kort.mov: 2 frames geëxtraheerd (verwacht 2, 1 per seconde), alle framebestanden bestaan",
+      "OK: wachtrijpagina toont alle 15 items",
+      "OK: videoframes verschijnen als zodanig in de wachtrij-UI",
+      "bewijs: gauntlet/resultaten/ronde_1/poort_1/upload_resultaten.json",
+      "bewijs: gauntlet/resultaten/ronde_1/poort_1/wachtrij.json",
+      "bewijs: gauntlet/resultaten/ronde_1/poort_1/wachtrij.png"
+    ]
+  },
+  {
+    "poort": 2,
+    "naam": "Feature-extractie",
+    "pass": true,
+    "fouten": [],
+    "bewijs": [
+      "OK: tomaat_gele_vlekken.jpg: valide, gevulde JSON-state (3256 tekens, 9 zones)",
+      "OK: tomaat_gezond_dag2.jpg: valide, gevulde JSON-state (3139 tekens, 9 zones)",
+      "OK: aubergine_klein.heic: valide, gevulde JSON-state (3141 tekens, 9 zones)",
+      "OK: kasrondgang_kort.mov (frame op 0 s): valide, gevulde JSON-state (3144 tekens, 9 zones)",
+      "OK: tomaat_gezond_dag1.jpg: valide, gevulde JSON-state (3126 tekens, 9 zones)",
+      "OK: komkommer_meeldauw.png: valide, gevulde JSON-state (3195 tekens, 9 zones)",
+      "OK: gerbera_bloem.jpg: valide, gevulde JSON-state (3325 tekens, 9 zones)",
+      "OK: tomaat_gezond_dag3.jpg: valide, gevulde JSON-state (3218 tekens, 9 zones)",
+      "OK: kasrondgang.mp4 (frame op 0 s): valide, gevulde JSON-state (3152 tekens, 9 zones)",
+      "OK: plant_met_marker.jpg: valide, gevulde JSON-state (3154 tekens, 9 zones)",
+      "OK: paprika_bruine_necrose.jpg: valide, gevulde JSON-state (3201 tekens, 9 zones)",
+      "OK: kasrondgang_kort.mov (frame op 1 s): valide, gevulde JSON-state (3205 tekens, 9 zones)",
+      "OK: kasrondgang.mp4 (frame op 1 s): valide, gevulde JSON-state (3162 tekens, 9 zones)",
+      "OK: kasrondgang.mp4 (frame op 2 s): valide, gevulde JSON-state (3204 tekens, 9 zones)",
+      "OK: kasrondgang.mp4 (frame op 3 s): valide, gevulde JSON-state (3229 tekens, 9 zones)",
+      "OK: tomaat_gezond_dag1.jpg en komkommer_meeldauw.png geven verschillende states (verschillend in: plant, kleuren_totaal, vlekken, bladvorm, textuur)",
+      "voorbeeld: bedekking 0.0751 vs 0.204; witte vlekken 0 vs 14",
+      "bewijs: gauntlet/resultaten/ronde_1/poort_2/states.json"
+    ]
+  },
+  {
+    "poort": 3,
+    "naam": "Soortherkenning (echte Jev-call)",
+    "pass": false,
+    "fouten": [
+      "FOUT: tomaat_gezond_dag1.jpg: geen Jev-antwoord (Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.)",
+      "FOUT: tomaat_gezond_dag2.jpg: geen Jev-antwoord (Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.)",
+      "FOUT: tomaat_gezond_dag3.jpg: geen Jev-antwoord (Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.)",
+      "FOUT: tomaat_gele_vlekken.jpg: geen Jev-antwoord (Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.)",
+      "FOUT: komkommer_meeldauw.png: geen Jev-antwoord (Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.)",
+      "FOUT: paprika_bruine_necrose.jpg: geen Jev-antwoord (Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.)",
+      "FOUT: aubergine_klein.heic: geen Jev-antwoord (Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.)",
+      "FOUT: gerbera_bloem.jpg: geen Jev-antwoord (Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.)",
+      "FOUT: plant_met_marker.jpg: geen Jev-antwoord (Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.)"
+    ],
+    "bewijs": [
+      "Jev-model: jev-1.13.0 via https://api.typesafe.ai/v1/systemone; JEV_TRANSPORT=None",
+      "OK: POST /analyseer -> 200",
+      "bewijs: gauntlet/resultaten/ronde_1/poort_3/soortherkenning.json",
+      "bewijs: gauntlet/resultaten/ronde_1/poort_3/dossier_tomaat_b.png"
+    ]
+  },
+  {
+    "poort": 4,
+    "naam": "Gezondheidsbeoordeling (echte Jev-call)",
+    "pass": false,
+    "fouten": [
+      "FOUT: tomaat_gezond_dag1.jpg: geen Jev-uitkomsten (Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.)",
+      "FOUT: tomaat_gezond_dag2.jpg: geen Jev-uitkomsten (Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.)",
+      "FOUT: tomaat_gezond_dag3.jpg: geen Jev-uitkomsten (Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.)",
+      "FOUT: tomaat_gele_vlekken.jpg: geen Jev-uitkomsten (Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.)",
+      "FOUT: komkommer_meeldauw.png: geen Jev-uitkomsten (Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.)",
+      "FOUT: paprika_bruine_necrose.jpg: geen Jev-uitkomsten (Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.)",
+      "FOUT: aubergine_klein.heic: geen Jev-uitkomsten (Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.)",
+      "FOUT: gerbera_bloem.jpg: geen Jev-uitkomsten (Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.)",
+      "FOUT: plant_met_marker.jpg: geen Jev-uitkomsten (Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.)"
+    ],
+    "bewijs": [
+      "bewijs: gauntlet/resultaten/ronde_1/poort_4/gezondheid.json",
+      "bewijs: gauntlet/resultaten/ronde_1/poort_4/dossier_komkommer.png"
+    ]
+  },
+  {
+    "poort": 5,
+    "naam": "Logging en filters",
+    "pass": false,
+    "fouten": [
+      "FOUT: groeimaat t.o.v. eerdere beelden aanwezig vanaf het tweede beeld: [True, False, True]",
+      "FOUT: elk beeld heeft Jev-uitkomsten met betrouwbaarheden"
+    ],
+    "bewijs": [
+      "OK: Tomaat A heeft 3 beelden in de tijdlijn",
+      "OK: tijdlijn chronologisch op EXIF-datum: ['2026-09-01T09:30:00', '2026-09-08T09:30:00', '2026-09-15T09:30:00']",
+      "OK: elk beeld heeft state, positie, datum en mediabestand",
+      "OK: dossierpagina toont drie beeldkaarten",
+      "alle dossiers hebben dezelfde soort; uitsluiting via soort niet apart testbaar in deze ronde",
+      "OK: filter status=AI-beoordeling mislukt: 9 dossier(s), API en UI kloppen met de dossierbestanden",
+      "OK: filter locatie=KAP2: 2 dossier(s), API en UI kloppen met de dossierbestanden",
+      "OK: filter locatie=KAP1-RIJ3-VAK2: 1 dossier(s), API en UI kloppen met de dossierbestanden",
+      "bewijs: gauntlet/resultaten/ronde_1/poort_5/filters.json",
+      "bewijs: gauntlet/resultaten/ronde_1/poort_5/dossier_tomaat_a.json",
+      "bewijs: gauntlet/resultaten/ronde_1/poort_5/tijdlijn_tomaat_a.png",
+      "bewijs: gauntlet/resultaten/ronde_1/poort_5/dossiers_filter_kap2.png"
+    ]
+  },
+  {
+    "poort": 6,
+    "naam": "Positie",
+    "pass": true,
+    "fouten": [],
+    "bewijs": [
+      "OK: EXIF-GPS uitgelezen uit tomaat_gezond_dag1.jpg: {'lat': 52.000136, 'lon': 4.500018} (verwacht 52.000136, 4.500018)",
+      "OK: GPS naar plattegrond: KAP1-RIJ3-VAK2 via bron 'gps' (verwacht KAP1-RIJ3-VAK2)",
+      "OK: EXIF-GPS uit HEIC: KAP3-RIJ8-VAK4",
+      "OK: foto zonder GPS krijgt melding 'Geen GPS-gegevens'",
+      "OK: markerfoto levert KAP2-RIJ14-VAK3 via bron 'marker' (verwacht KAP2-RIJ14-VAK3, marker-id 167)",
+      "OK: beide posities verschijnen als stip op de kasplattegrond",
+      "OK: dossierpagina toont de positie en de plattegrond met de plant gemarkeerd",
+      "bewijs: gauntlet/resultaten/ronde_1/poort_6/posities.json",
+      "bewijs: gauntlet/resultaten/ronde_1/poort_6/plattegrond.png"
+    ]
+  },
+  {
+    "poort": 7,
+    "naam": "Markergenerator (rondgangtest)",
+    "pass": false,
+    "fouten": [
+      "FOUT: leesbare codering staat als tekst onder elke marker in de PDF"
+    ],
+    "bewijs": [
+      "OK: POST /markers/pdf -> 200 application/pdf, 53867 bytes",
+      "OK: PDF bevat 15 unieke markers (minimaal 10)",
+      "OK: rondgang: 15 van 15 markers correct teruggelezen uit de gerasterde PDF via poort-6-herkenning",
+      "OK: alle teruggelezen marker-id's zijn uniek",
+      "bewijs: gauntlet/resultaten/ronde_1/poort_7/markers_kap2_rij13-15.pdf",
+      "bewijs: gauntlet/resultaten/ronde_1/poort_7/rondgang.json"
+    ]
+  },
+  {
+    "poort": 8,
+    "naam": "Robuustheid",
+    "pass": true,
+    "fouten": [],
+    "bewijs": [
+      "OK: corrupt.jpg: nette Nederlandse melding, niets in de wachtrij, geen crash",
+      "OK: zonder_exif.jpg: verwerkt met melding 'Geen EXIF-gegevens in dit beeld; de datum van inladen is gebruikt als opnamedatum. Geen positiemarker herkend in het bee…'",
+      "OK: foto zonder marker: melding 'Geen positiemarker herkend', positie onbekend zonder crash",
+      "OK: onbekend bestandstype (.txt): nette melding",
+      "OK: Jev time-out (2 pogingen): status 'AI-beoordeling mislukt', melding 'De AI-beoordeling duurde te lang en is afgebroken (time-out). Het beeld is bewaard; probee'",
+      "OK: time-outmelding zichtbaar in de UI en state bewaard in het dossier",
+      "bewijs: gauntlet/resultaten/ronde_1/poort_8/dossier_timeout.png",
+      "OK: applicatielog zonder tracebacks of ERROR-regels na alle foutscenario's",
+      "OK: onbekend dossier geeft een nette 404-pagina",
+      "OK: analyseren met lege wachtrij geeft een nette melding"
+    ]
+  },
+  {
+    "poort": 9,
+    "naam": "Eindcontrole",
+    "pass": false,
+    "fouten": [
+      "FOUT: volledige flow: 3 beelden beoordeeld door Jev zonder fouten"
+    ],
+    "bewijs": [
+      "OK: upload foto + video: 3 items in de wachtrij",
+      "OK: pagina / -> 200, lang=nl",
+      "OK: pagina /inladen -> 200, lang=nl",
+      "OK: pagina /wachtrij -> 200, lang=nl",
+      "OK: pagina /dossiers -> 200, lang=nl",
+      "OK: pagina /dossiers?soort=tomaat&status=gelogd&locatie=KAP1 -> 200, lang=nl",
+      "OK: pagina /plattegrond -> 200, lang=nl",
+      "OK: pagina /markers -> 200, lang=nl",
+      "OK: pagina /dossier/eindcontrole-e36fde -> 200, lang=nl",
+      "OK: geen Engelse UI-teksten gevonden (schoon)",
+      "OK: marker-PDF via de UI-flow",
+      "OK: applicatielog hoofdrun is schoon (117 regels, 0 fout/traceback-regels)",
+      "OK: applicatielog eindcontrole is schoon (22 regels, 0 fout/traceback-regels)",
+      "bewijs: gauntlet/resultaten/ronde_1/poort_9/stappen.json",
+      "bewijs: gauntlet/resultaten/ronde_1/poort_9/dossier_eindcontrole.html"
+    ]
+  }
+]

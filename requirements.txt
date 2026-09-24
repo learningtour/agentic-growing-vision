@@ -1,0 +1,9 @@
+# KasScan – runtime-afhankelijkheden (Python 3.11+)
+flask>=3.0
+opencv-python-headless>=4.10
+pillow>=10.0
+pillow-heif>=0.16
+numpy>=1.26
+reportlab>=4.0
+typesafe-sdk>=0.7.1
+python-dotenv>=1.0

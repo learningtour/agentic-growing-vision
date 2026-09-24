@@ -1,0 +1,19 @@
+{% extends "basis.html" %}
+{% from "_plattegrond.html" import plattegrond %}
+{% block titel %}Plattegrond{% endblock %}
+{% block inhoud %}
+<h1>Kasplattegrond</h1>
+<p class="grijs">{{ kas.aantal_kappen }} kappen × {{ kas.rijen_per_kap }} rijen × {{ kas.vakken_per_rij }} vakken. Elke stip is een plantdossier met bekende positie.</p>
+{{ plattegrond(kas, posities, gekozen) }}
+<h2>Planten met positie ({{ posities|length }})</h2>
+<table class="tabel">
+  <thead><tr><th>Plant</th><th>Positie</th><th>Status</th><th>Gezondheid</th></tr></thead>
+  <tbody>
+  {% for p in posities %}
+  <tr data-positie="{{ p.code }}"><td><a href="{{ url_for('kasscan.dossier_pagina', plant_id=p.plant_id) }}">{{ p.naam }}</a></td><td>{{ p.code }}</td><td>{{ p.status or '–' }}</td><td>{{ p.gezondheid or '–' }}</td></tr>
+  {% else %}
+  <tr><td colspan="4" class="grijs">Nog geen planten met een bekende positie.</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beelden inladen · KasScan</title>
+  <link rel="stylesheet" href="/static/stijl.css">
+</head>
+<body>
+<header class="kop">
+  <a class="logo" href="/">🌱 KasScan</a>
+  <nav>
+    <a href="/inladen">Inladen</a>
+    <a href="/wachtrij">Wachtrij</a>
+    <a href="/dossiers">Dossiers</a>
+    <a href="/plattegrond">Plattegrond</a>
+    <a href="/markers">Markers</a>
+  </nav>
+</header>
+<main class="inhoud">
+  
+    
+      <ul class="meldingen">
+        <li class="melding fout">Het bestand &#39;099e20a5_corrupt.jpg&#39; kon niet als afbeelding worden gelezen (OSError). Controleer of het bestand niet beschadigd is.</li>
+      </ul>
+    
+  
+  
+<h1>Beelden inladen</h1>
+<form method="post" enctype="multipart/form-data" class="formulier">
+  <label>Foto's of video's
+    <input type="file" name="bestanden" multiple required accept=".heic,.heif,.jpeg,.jpg,.png,.mov,.mp4">
+  </label>
+  <p class="grijs klein">Foto's: .heic, .heif, .jpeg, .jpg, .png · Video's: .mov, .mp4 (er wordt 1 frame per seconde geëxtraheerd).</p>
+  <label>Plantnaam of dossier (optioneel; alle bestanden in deze batch komen in hetzelfde dossier)
+    <input type="text" name="plant_naam" placeholder="bijv. Tomaat rij 14 plant 3">
+  </label>
+  <label>Positie handmatig (optioneel, bijv. KAP2-RIJ14-VAK3; een herkende marker of EXIF-GPS wordt anders gebruikt)
+    <input type="text" name="positie" placeholder="KAP2-RIJ14-VAK3">
+  </label>
+  <button type="submit" class="knop">Toevoegen aan wachtrij</button>
+</form>
+
+</main>
+<footer class="voet">KasScan · beeldanalyse voor de glastuinbouw · AI-beslissingen via Jev (TypeSafe AI)</footer>
+</body>
+</html>

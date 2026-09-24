@@ -1,0 +1,2927 @@
+{
+  "tomaat_gele_vlekken.jpg": {
+    "beeld": {
+      "breedte_px": 640,
+      "hoogte_px": 480,
+      "gem_helderheid": 105.5
+    },
+    "plant": {
+      "bedekking": 0.1027,
+      "bbox": {
+        "x": 0.341,
+        "y": 0.229,
+        "breedte": 0.353,
+        "hoogte": 0.633
+      },
+      "gem_tint": 46.8,
+      "gem_verzadiging": 132.9,
+      "gem_helderheid": 184.0,
+      "donkergroen_aandeel": 0.019
+    },
+    "kleuren_totaal": {
+      "groen": 0.1016,
+      "geel": 0.0119,
+      "oranje": 0.0006,
+      "rood": 0.0079,
+      "roze": 0.0,
+      "paars": 0.0,
+      "bruin": 0.8772,
+      "wit_grijs": 0.0,
+      "donker": 0.0
+    },
+    "kleuren_in_plant": {
+      "groen": 0.813,
+      "geel": 0.0942,
+      "bruin": 0.0368,
+      "wit_grijs": 0.0
+    },
+    "zones": [
+      {
+        "zone": "rij1_kolom1",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9981,
+        "wit_grijs": 0.0,
+        "gem_tint": 12.9,
+        "gem_verzadiging": 94.6,
+        "gem_helderheid": 98.9
+      },
+      {
+        "zone": "rij1_kolom2",
+        "groen": 0.0746,
+        "geel": 0.0003,
+        "bruin": 0.9211,
+        "wit_grijs": 0.0,
+        "gem_tint": 15.5,
+        "gem_verzadiging": 97.2,
+        "gem_helderheid": 105.8
+      },
+      {
+        "zone": "rij1_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9981,
+        "wit_grijs": 0.0,
+        "gem_tint": 12.9,
+        "gem_verzadiging": 94.5,
+        "gem_helderheid": 98.9
+      },
+      {
+        "zone": "rij2_kolom1",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9983,
+        "wit_grijs": 0.0,
+        "gem_tint": 12.9,
+        "gem_verzadiging": 95.0,
+        "gem_helderheid": 94.0
+      },
+      {
+        "zone": "rij2_kolom2",
+        "groen": 0.6389,
+        "geel": 0.1067,
+        "bruin": 0.1915,
+        "wit_grijs": 0.0,
+        "gem_tint": 35.8,
+        "gem_verzadiging": 138.3,
+        "gem_helderheid": 174.2
+      },
+      {
+        "zone": "rij2_kolom3",
+        "groen": 0.0097,
+        "geel": 0.0,
+        "bruin": 0.9879,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.3,
+        "gem_verzadiging": 95.2,
+        "gem_helderheid": 94.6
+      },
+      {
+        "zone": "rij3_kolom1",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.998,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.0,
+        "gem_verzadiging": 95.1,
+        "gem_helderheid": 88.9
+      },
+      {
+        "zone": "rij3_kolom2",
+        "groen": 0.193,
+        "geel": 0.0,
+        "bruin": 0.8016,
+        "wit_grijs": 0.0,
+        "gem_tint": 19.7,
+        "gem_verzadiging": 102.1,
+        "gem_helderheid": 105.7
+      },
+      {
+        "zone": "rij3_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9987,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.0,
+        "gem_verzadiging": 95.2,
+        "gem_helderheid": 88.9
+      }
+    ],
+    "vlekken": {
+      "geel": {
+        "aantal": 12,
+        "aandeel_van_blad": 0.1016,
+        "gem_rondheid": 0.638,
+        "grootste_aandeel_van_blad": 0.0192
+      },
+      "bruin": {
+        "aantal": 3,
+        "aandeel_van_blad": 0.0157,
+        "gem_rondheid": 0.44,
+        "grootste_aandeel_van_blad": 0.0071
+      },
+      "wit_grijs": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      }
+    },
+    "vruchten_bloemen": {
+      "rood": {
+        "aantal": 2,
+        "opp_aandeel": 0.0058,
+        "gem_rondheid": 0.876,
+        "gem_langwerpigheid": 1.0,
+        "grootste_aandeel": 0.0029
+      },
+      "oranje": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "paars": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "roze": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      }
+    },
+    "langwerpige_donkergroene_structuren": {
+      "aantal": 0
+    },
+    "bladvorm": {
+      "aantal_bladsegmenten": 1,
+      "gem_soliditeit": 0.714,
+      "gem_extent": 0.488,
+      "gem_aspect": 1.35,
+      "gem_kartelindex": 2.134
+    },
+    "textuur": {
+      "laplace_variantie": 662.5,
+      "lokale_spreiding": 11.65,
+      "randdichtheid": 0.119
+    },
+    "samenvatting": "Groene plantbedekking 10% van het beeld. 12 gele vlek(ken), 10.2% van het blad. 3 bruine vlek(ken), 1.6% van het blad. 2 rood object(en), rondheid 0.88, 0.6% van het beeld."
+  },
+  "tomaat_gezond_dag2.jpg": {
+    "beeld": {
+      "breedte_px": 640,
+      "hoogte_px": 480,
+      "gem_helderheid": 100.2
+    },
+    "plant": {
+      "bedekking": 0.126,
+      "bbox": {
+        "x": 0.305,
+        "y": 0.24,
+        "breedte": 0.441,
+        "hoogte": 0.556
+      },
+      "gem_tint": 57.3,
+      "gem_verzadiging": 182.0,
+      "gem_helderheid": 143.7,
+      "donkergroen_aandeel": 0.0432
+    },
+    "kleuren_totaal": {
+      "groen": 0.1252,
+      "geel": 0.0,
+      "oranje": 0.0,
+      "rood": 0.0022,
+      "roze": 0.0,
+      "paars": 0.0,
+      "bruin": 0.8721,
+      "wit_grijs": 0.0,
+      "donker": 0.0
+    },
+    "kleuren_in_plant": {
+      "groen": 0.9655,
+      "geel": 0.0,
+      "bruin": 0.031,
+      "wit_grijs": 0.0
+    },
+    "zones": [
+      {
+        "zone": "rij1_kolom1",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9988,
+        "wit_grijs": 0.0,
+        "gem_tint": 12.8,
+        "gem_verzadiging": 95.1,
+        "gem_helderheid": 99.2
+      },
+      {
+        "zone": "rij1_kolom2",
+        "groen": 0.0964,
+        "geel": 0.0,
+        "bruin": 0.8994,
+        "wit_grijs": 0.0,
+        "gem_tint": 17.0,
+        "gem_verzadiging": 102.4,
+        "gem_helderheid": 103.5
+      },
+      {
+        "zone": "rij1_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9978,
+        "wit_grijs": 0.0,
+        "gem_tint": 12.9,
+        "gem_verzadiging": 94.9,
+        "gem_helderheid": 99.1
+      },
+      {
+        "zone": "rij2_kolom1",
+        "groen": 0.0102,
+        "geel": 0.0,
+        "bruin": 0.9871,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.2,
+        "gem_verzadiging": 95.5,
+        "gem_helderheid": 94.5
+      },
+      {
+        "zone": "rij2_kolom2",
+        "groen": 0.8752,
+        "geel": 0.0,
+        "bruin": 0.1211,
+        "wit_grijs": 0.0,
+        "gem_tint": 52.5,
+        "gem_verzadiging": 173.3,
+        "gem_helderheid": 138.3
+      },
+      {
+        "zone": "rij2_kolom3",
+        "groen": 0.0802,
+        "geel": 0.0,
+        "bruin": 0.9168,
+        "wit_grijs": 0.0,
+        "gem_tint": 16.4,
+        "gem_verzadiging": 101.8,
+        "gem_helderheid": 97.3
+      },
+      {
+        "zone": "rij3_kolom1",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9992,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.0,
+        "gem_verzadiging": 95.3,
+        "gem_helderheid": 88.9
+      },
+      {
+        "zone": "rij3_kolom2",
+        "groen": 0.0661,
+        "geel": 0.0,
+        "bruin": 0.9295,
+        "wit_grijs": 0.0,
+        "gem_tint": 15.8,
+        "gem_verzadiging": 100.1,
+        "gem_helderheid": 92.6
+      },
+      {
+        "zone": "rij3_kolom3",
+        "groen": 0.0001,
+        "geel": 0.0,
+        "bruin": 0.998,
+        "wit_grijs": 0.0,
+        "gem_tint": 12.9,
+        "gem_verzadiging": 94.8,
+        "gem_helderheid": 88.9
+      }
+    ],
+    "vlekken": {
+      "geel": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      },
+      "bruin": {
+        "aantal": 1,
+        "aandeel_van_blad": 0.0032,
+        "gem_rondheid": 0.445,
+        "grootste_aandeel_van_blad": 0.0032
+      },
+      "wit_grijs": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      }
+    },
+    "vruchten_bloemen": {
+      "rood": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "oranje": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "paars": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "roze": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      }
+    },
+    "langwerpige_donkergroene_structuren": {
+      "aantal": 0
+    },
+    "bladvorm": {
+      "aantal_bladsegmenten": 1,
+      "gem_soliditeit": 0.769,
+      "gem_extent": 0.567,
+      "gem_aspect": 1.18,
+      "gem_kartelindex": 1.604
+    },
+    "textuur": {
+      "laplace_variantie": 219.4,
+      "lokale_spreiding": 5.99,
+      "randdichtheid": 0.0868
+    },
+    "samenvatting": "Groene plantbedekking 13% van het beeld. 1 bruine vlek(ken), 0.3% van het blad."
+  },
+  "aubergine_klein.heic": {
+    "beeld": {
+      "breedte_px": 640,
+      "hoogte_px": 480,
+      "gem_helderheid": 94.5
+    },
+    "plant": {
+      "bedekking": 0.0274,
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "breedte": 0.997,
+        "hoogte": 0.992
+      },
+      "gem_tint": 55.1,
+      "gem_verzadiging": 101.5,
+      "gem_helderheid": 114.1,
+      "donkergroen_aandeel": 0.2922
+    },
+    "kleuren_totaal": {
+      "groen": 0.0271,
+      "geel": 0.0,
+      "oranje": 0.0,
+      "rood": 0.0137,
+      "roze": 0.0,
+      "paars": 0.0004,
+      "bruin": 0.9309,
+      "wit_grijs": 0.0,
+      "donker": 0.0
+    },
+    "kleuren_in_plant": {
+      "groen": 0.8109,
+      "geel": 0.0,
+      "bruin": 0.0749,
+      "wit_grijs": 0.0
+    },
+    "zones": [
+      {
+        "zone": "rij1_kolom1",
+        "groen": 0.0006,
+        "geel": 0.0,
+        "bruin": 0.9621,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.7,
+        "gem_verzadiging": 95.0,
+        "gem_helderheid": 99.0
+      },
+      {
+        "zone": "rij1_kolom2",
+        "groen": 0.0005,
+        "geel": 0.0,
+        "bruin": 0.9616,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.6,
+        "gem_verzadiging": 95.2,
+        "gem_helderheid": 99.1
+      },
+      {
+        "zone": "rij1_kolom3",
+        "groen": 0.0009,
+        "geel": 0.0,
+        "bruin": 0.9624,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.7,
+        "gem_verzadiging": 95.0,
+        "gem_helderheid": 99.1
+      },
+      {
+        "zone": "rij2_kolom1",
+        "groen": 0.0008,
+        "geel": 0.0,
+        "bruin": 0.9574,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.8,
+        "gem_verzadiging": 95.0,
+        "gem_helderheid": 93.9
+      },
+      {
+        "zone": "rij2_kolom2",
+        "groen": 0.2369,
+        "geel": 0.0,
+        "bruin": 0.702,
+        "wit_grijs": 0.0,
+        "gem_tint": 27.9,
+        "gem_verzadiging": 99.7,
+        "gem_helderheid": 99.1
+      },
+      {
+        "zone": "rij2_kolom3",
+        "groen": 0.0011,
+        "geel": 0.0,
+        "bruin": 0.9607,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.9,
+        "gem_verzadiging": 95.0,
+        "gem_helderheid": 93.9
+      },
+      {
+        "zone": "rij3_kolom1",
+        "groen": 0.0009,
+        "geel": 0.0,
+        "bruin": 0.9578,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.9,
+        "gem_verzadiging": 95.3,
+        "gem_helderheid": 88.9
+      },
+      {
+        "zone": "rij3_kolom2",
+        "groen": 0.0014,
+        "geel": 0.0,
+        "bruin": 0.9558,
+        "wit_grijs": 0.0,
+        "gem_tint": 14.0,
+        "gem_verzadiging": 95.3,
+        "gem_helderheid": 88.9
+      },
+      {
+        "zone": "rij3_kolom3",
+        "groen": 0.0009,
+        "geel": 0.0,
+        "bruin": 0.958,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.8,
+        "gem_verzadiging": 95.6,
+        "gem_helderheid": 89.0
+      }
+    ],
+    "vlekken": {
+      "geel": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      },
+      "bruin": {
+        "aantal": 2,
+        "aandeel_van_blad": 0.0432,
+        "gem_rondheid": 0.304,
+        "grootste_aandeel_van_blad": 0.0276
+      },
+      "wit_grijs": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      }
+    },
+    "vruchten_bloemen": {
+      "rood": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "oranje": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "paars": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "roze": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      }
+    },
+    "langwerpige_donkergroene_structuren": {
+      "aantal": 0
+    },
+    "bladvorm": {
+      "aantal_bladsegmenten": 1,
+      "gem_soliditeit": 0.674,
+      "gem_extent": 0.534,
+      "gem_aspect": 1.15,
+      "gem_kartelindex": 1.605
+    },
+    "textuur": {
+      "laplace_variantie": 251.2,
+      "lokale_spreiding": 7.73,
+      "randdichtheid": 0.1491
+    },
+    "samenvatting": "Groene plantbedekking 3% van het beeld. 2 bruine vlek(ken), 4.3% van het blad."
+  },
+  "kasrondgang_kort.mov (frame op 0 s)": {
+    "beeld": {
+      "breedte_px": 640,
+      "hoogte_px": 480,
+      "gem_helderheid": 99.8
+    },
+    "plant": {
+      "bedekking": 0.1497,
+      "bbox": {
+        "x": 0.186,
+        "y": 0.215,
+        "breedte": 0.814,
+        "hoogte": 0.573
+      },
+      "gem_tint": 57.3,
+      "gem_verzadiging": 184.4,
+      "gem_helderheid": 146.0,
+      "donkergroen_aandeel": 0.0459
+    },
+    "kleuren_totaal": {
+      "groen": 0.149,
+      "geel": 0.0,
+      "oranje": 0.0,
+      "rood": 0.0005,
+      "roze": 0.0,
+      "paars": 0.0,
+      "bruin": 0.8498,
+      "wit_grijs": 0.0,
+      "donker": 0.0
+    },
+    "kleuren_in_plant": {
+      "groen": 0.9722,
+      "geel": 0.0,
+      "bruin": 0.0253,
+      "wit_grijs": 0.0
+    },
+    "zones": [
+      {
+        "zone": "rij1_kolom1",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9999,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.7,
+        "gem_verzadiging": 97.7,
+        "gem_helderheid": 96.7
+      },
+      {
+        "zone": "rij1_kolom2",
+        "groen": 0.0705,
+        "geel": 0.0,
+        "bruin": 0.9282,
+        "wit_grijs": 0.0,
+        "gem_tint": 16.8,
+        "gem_verzadiging": 104.1,
+        "gem_helderheid": 99.9
+      },
+      {
+        "zone": "rij1_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9998,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.7,
+        "gem_verzadiging": 98.5,
+        "gem_helderheid": 96.7
+      },
+      {
+        "zone": "rij2_kolom1",
+        "groen": 0.242,
+        "geel": 0.0,
+        "bruin": 0.756,
+        "wit_grijs": 0.0,
+        "gem_tint": 24.3,
+        "gem_verzadiging": 118.9,
+        "gem_helderheid": 103.5
+      },
+      {
+        "zone": "rij2_kolom2",
+        "groen": 0.6773,
+        "geel": 0.0,
+        "bruin": 0.3206,
+        "wit_grijs": 0.0,
+        "gem_tint": 43.8,
+        "gem_verzadiging": 159.9,
+        "gem_helderheid": 124.3
+      },
+      {
+        "zone": "rij2_kolom3",
+        "groen": 0.2031,
+        "geel": 0.0,
+        "bruin": 0.795,
+        "wit_grijs": 0.0,
+        "gem_tint": 21.9,
+        "gem_verzadiging": 112.4,
+        "gem_helderheid": 110.1
+      },
+      {
+        "zone": "rij3_kolom1",
+        "groen": 0.0889,
+        "geel": 0.0,
+        "bruin": 0.9095,
+        "wit_grijs": 0.0,
+        "gem_tint": 17.5,
+        "gem_verzadiging": 106.1,
+        "gem_helderheid": 91.2
+      },
+      {
+        "zone": "rij3_kolom2",
+        "groen": 0.0589,
+        "geel": 0.0,
+        "bruin": 0.9393,
+        "wit_grijs": 0.0,
+        "gem_tint": 16.0,
+        "gem_verzadiging": 103.4,
+        "gem_helderheid": 89.5
+      },
+      {
+        "zone": "rij3_kolom3",
+        "groen": 0.0012,
+        "geel": 0.0,
+        "bruin": 0.9986,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.5,
+        "gem_verzadiging": 98.3,
+        "gem_helderheid": 86.6
+      }
+    ],
+    "vlekken": {
+      "geel": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      },
+      "bruin": {
+        "aantal": 1,
+        "aandeel_van_blad": 0.0028,
+        "gem_rondheid": 0.319,
+        "grootste_aandeel_van_blad": 0.0028
+      },
+      "wit_grijs": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      }
+    },
+    "vruchten_bloemen": {
+      "rood": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "oranje": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "paars": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "roze": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      }
+    },
+    "langwerpige_donkergroene_structuren": {
+      "aantal": 0
+    },
+    "bladvorm": {
+      "aantal_bladsegmenten": 2,
+      "gem_soliditeit": 0.796,
+      "gem_extent": 0.551,
+      "gem_aspect": 1.21,
+      "gem_kartelindex": 1.307
+    },
+    "textuur": {
+      "laplace_variantie": 162.9,
+      "lokale_spreiding": 5.12,
+      "randdichtheid": 0.0855
+    },
+    "samenvatting": "Groene plantbedekking 15% van het beeld. 1 bruine vlek(ken), 0.3% van het blad."
+  },
+  "tomaat_gezond_dag1.jpg": {
+    "beeld": {
+      "breedte_px": 640,
+      "hoogte_px": 480,
+      "gem_helderheid": 97.8
+    },
+    "plant": {
+      "bedekking": 0.0751,
+      "bbox": {
+        "x": 0.325,
+        "y": 0.3,
+        "breedte": 0.339,
+        "hoogte": 0.421
+      },
+      "gem_tint": 56.9,
+      "gem_verzadiging": 180.1,
+      "gem_helderheid": 145.6,
+      "donkergroen_aandeel": 0.0497
+    },
+    "kleuren_totaal": {
+      "groen": 0.0743,
+      "geel": 0.0,
+      "oranje": 0.0,
+      "rood": 0.0019,
+      "roze": 0.0,
+      "paars": 0.0,
+      "bruin": 0.9231,
+      "wit_grijs": 0.0,
+      "donker": 0.0
+    },
+    "kleuren_in_plant": {
+      "groen": 0.9536,
+      "geel": 0.0,
+      "bruin": 0.0421,
+      "wit_grijs": 0.0
+    },
+    "zones": [
+      {
+        "zone": "rij1_kolom1",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9979,
+        "wit_grijs": 0.0,
+        "gem_tint": 12.9,
+        "gem_verzadiging": 94.7,
+        "gem_helderheid": 99.0
+      },
+      {
+        "zone": "rij1_kolom2",
+        "groen": 0.0136,
+        "geel": 0.0,
+        "bruin": 0.9842,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.5,
+        "gem_verzadiging": 95.7,
+        "gem_helderheid": 99.5
+      },
+      {
+        "zone": "rij1_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9985,
+        "wit_grijs": 0.0,
+        "gem_tint": 12.9,
+        "gem_verzadiging": 94.7,
+        "gem_helderheid": 99.0
+      },
+      {
+        "zone": "rij2_kolom1",
+        "groen": 0.0006,
+        "geel": 0.0,
+        "bruin": 0.9968,
+        "wit_grijs": 0.0,
+        "gem_tint": 12.9,
+        "gem_verzadiging": 94.9,
+        "gem_helderheid": 94.0
+      },
+      {
+        "zone": "rij2_kolom2",
+        "groen": 0.6323,
+        "geel": 0.0,
+        "bruin": 0.3615,
+        "wit_grijs": 0.0,
+        "gem_tint": 41.2,
+        "gem_verzadiging": 149.8,
+        "gem_helderheid": 127.3
+      },
+      {
+        "zone": "rij2_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9978,
+        "wit_grijs": 0.0,
+        "gem_tint": 12.8,
+        "gem_verzadiging": 94.9,
+        "gem_helderheid": 94.0
+      },
+      {
+        "zone": "rij3_kolom1",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9983,
+        "wit_grijs": 0.0,
+        "gem_tint": 12.9,
+        "gem_verzadiging": 94.8,
+        "gem_helderheid": 88.9
+      },
+      {
+        "zone": "rij3_kolom2",
+        "groen": 0.0235,
+        "geel": 0.0,
+        "bruin": 0.9735,
+        "wit_grijs": 0.0,
+        "gem_tint": 14.0,
+        "gem_verzadiging": 96.9,
+        "gem_helderheid": 90.0
+      },
+      {
+        "zone": "rij3_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9981,
+        "wit_grijs": 0.0,
+        "gem_tint": 12.9,
+        "gem_verzadiging": 94.8,
+        "gem_helderheid": 88.8
+      }
+    ],
+    "vlekken": {
+      "geel": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      },
+      "bruin": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      },
+      "wit_grijs": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      }
+    },
+    "vruchten_bloemen": {
+      "rood": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "oranje": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "paars": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "roze": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      }
+    },
+    "langwerpige_donkergroene_structuren": {
+      "aantal": 0
+    },
+    "bladvorm": {
+      "aantal_bladsegmenten": 1,
+      "gem_soliditeit": 0.758,
+      "gem_extent": 0.528,
+      "gem_aspect": 1.08,
+      "gem_kartelindex": 1.493
+    },
+    "textuur": {
+      "laplace_variantie": 262.3,
+      "lokale_spreiding": 6.98,
+      "randdichtheid": 0.1192
+    },
+    "samenvatting": "Groene plantbedekking 8% van het beeld. Geen verkleuringen of vlekken gedetecteerd."
+  },
+  "komkommer_meeldauw.png": {
+    "beeld": {
+      "breedte_px": 640,
+      "hoogte_px": 480,
+      "gem_helderheid": 214.2
+    },
+    "plant": {
+      "bedekking": 0.204,
+      "bbox": {
+        "x": 0.266,
+        "y": 0.185,
+        "breedte": 0.486,
+        "hoogte": 0.673
+      },
+      "gem_tint": 57.3,
+      "gem_verzadiging": 170.8,
+      "gem_helderheid": 181.6,
+      "donkergroen_aandeel": 0.0265
+    },
+    "kleuren_totaal": {
+      "groen": 0.2027,
+      "geel": 0.0,
+      "oranje": 0.0,
+      "rood": 0.0,
+      "roze": 0.0,
+      "paars": 0.0,
+      "bruin": 0.0,
+      "wit_grijs": 0.7966,
+      "donker": 0.0
+    },
+    "kleuren_in_plant": {
+      "groen": 0.9366,
+      "geel": 0.0,
+      "bruin": 0.0,
+      "wit_grijs": 0.062
+    },
+    "zones": [
+      {
+        "zone": "rij1_kolom1",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 0.9997,
+        "gem_tint": 72.4,
+        "gem_verzadiging": 12.2,
+        "gem_helderheid": 233.9
+      },
+      {
+        "zone": "rij1_kolom2",
+        "groen": 0.2875,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 0.7116,
+        "gem_tint": 67.0,
+        "gem_verzadiging": 57.1,
+        "gem_helderheid": 223.5
+      },
+      {
+        "zone": "rij1_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 0.9999,
+        "gem_tint": 72.3,
+        "gem_verzadiging": 12.3,
+        "gem_helderheid": 233.9
+      },
+      {
+        "zone": "rij2_kolom1",
+        "groen": 0.1297,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 0.8697,
+        "gem_tint": 70.1,
+        "gem_verzadiging": 32.9,
+        "gem_helderheid": 217.1
+      },
+      {
+        "zone": "rij2_kolom2",
+        "groen": 0.9064,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 0.0916,
+        "gem_tint": 56.2,
+        "gem_verzadiging": 157.5,
+        "gem_helderheid": 182.1
+      },
+      {
+        "zone": "rij2_kolom3",
+        "groen": 0.1067,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 0.8925,
+        "gem_tint": 70.6,
+        "gem_verzadiging": 29.6,
+        "gem_helderheid": 218.7
+      },
+      {
+        "zone": "rij3_kolom1",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 0.9994,
+        "gem_tint": 72.9,
+        "gem_verzadiging": 12.9,
+        "gem_helderheid": 210.4
+      },
+      {
+        "zone": "rij3_kolom2",
+        "groen": 0.396,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 0.6026,
+        "gem_tint": 66.2,
+        "gem_verzadiging": 76.6,
+        "gem_helderheid": 198.3
+      },
+      {
+        "zone": "rij3_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 0.9995,
+        "gem_tint": 72.4,
+        "gem_verzadiging": 12.8,
+        "gem_helderheid": 210.3
+      }
+    ],
+    "vlekken": {
+      "geel": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      },
+      "bruin": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      },
+      "wit_grijs": {
+        "aantal": 14,
+        "aandeel_van_blad": 0.0391,
+        "gem_rondheid": 0.788,
+        "grootste_aandeel_van_blad": 0.0048
+      }
+    },
+    "vruchten_bloemen": {
+      "rood": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "oranje": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "paars": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "roze": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      }
+    },
+    "langwerpige_donkergroene_structuren": {
+      "aantal": 1
+    },
+    "bladvorm": {
+      "aantal_bladsegmenten": 1,
+      "gem_soliditeit": 0.915,
+      "gem_extent": 0.654,
+      "gem_aspect": 1.04,
+      "gem_kartelindex": 1.191
+    },
+    "textuur": {
+      "laplace_variantie": 501.0,
+      "lokale_spreiding": 9.82,
+      "randdichtheid": 0.0693
+    },
+    "samenvatting": "Groene plantbedekking 20% van het beeld. 14 witte/grijze vlek(ken), 3.9% van het blad. 1 langwerpige donkergroene structuur/structuren."
+  },
+  "gerbera_bloem.jpg": {
+    "beeld": {
+      "breedte_px": 640,
+      "hoogte_px": 480,
+      "gem_helderheid": 215.2
+    },
+    "plant": {
+      "bedekking": 0.0623,
+      "bbox": {
+        "x": 0.312,
+        "y": 0.308,
+        "breedte": 0.348,
+        "hoogte": 0.49
+      },
+      "gem_tint": 58.2,
+      "gem_verzadiging": 177.1,
+      "gem_helderheid": 147.8,
+      "donkergroen_aandeel": 0.018
+    },
+    "kleuren_totaal": {
+      "groen": 0.0614,
+      "geel": 0.0001,
+      "oranje": 0.0,
+      "rood": 0.0219,
+      "roze": 0.0134,
+      "paars": 0.0,
+      "bruin": 0.0019,
+      "wit_grijs": 0.8992,
+      "donker": 0.0
+    },
+    "kleuren_in_plant": {
+      "groen": 0.7931,
+      "geel": 0.0009,
+      "bruin": 0.011,
+      "wit_grijs": 0.0254
+    },
+    "zones": [
+      {
+        "zone": "rij1_kolom1",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 1.0,
+        "gem_tint": 42.5,
+        "gem_verzadiging": 7.0,
+        "gem_helderheid": 231.3
+      },
+      {
+        "zone": "rij1_kolom2",
+        "groen": 0.0041,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 0.993,
+        "gem_tint": 44.3,
+        "gem_verzadiging": 8.0,
+        "gem_helderheid": 231.0
+      },
+      {
+        "zone": "rij1_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 1.0,
+        "gem_tint": 42.7,
+        "gem_verzadiging": 7.0,
+        "gem_helderheid": 231.3
+      },
+      {
+        "zone": "rij2_kolom1",
+        "groen": 0.0068,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 0.9929,
+        "gem_tint": 44.1,
+        "gem_verzadiging": 8.2,
+        "gem_helderheid": 219.2
+      },
+      {
+        "zone": "rij2_kolom2",
+        "groen": 0.4224,
+        "geel": 0.0008,
+        "bruin": 0.0171,
+        "wit_grijs": 0.2293,
+        "gem_tint": 90.0,
+        "gem_verzadiging": 140.1,
+        "gem_helderheid": 187.6
+      },
+      {
+        "zone": "rij2_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 1.0,
+        "gem_tint": 42.7,
+        "gem_verzadiging": 7.0,
+        "gem_helderheid": 219.6
+      },
+      {
+        "zone": "rij3_kolom1",
+        "groen": 0.0002,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 0.9997,
+        "gem_tint": 41.7,
+        "gem_verzadiging": 7.1,
+        "gem_helderheid": 207.8
+      },
+      {
+        "zone": "rij3_kolom2",
+        "groen": 0.12,
+        "geel": 0.0001,
+        "bruin": 0.0002,
+        "wit_grijs": 0.8763,
+        "gem_tint": 46.5,
+        "gem_verzadiging": 27.7,
+        "gem_helderheid": 201.1
+      },
+      {
+        "zone": "rij3_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 1.0,
+        "gem_tint": 42.7,
+        "gem_verzadiging": 7.1,
+        "gem_helderheid": 207.8
+      }
+    ],
+    "vlekken": {
+      "geel": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      },
+      "bruin": {
+        "aantal": 1,
+        "aandeel_van_blad": 0.0082,
+        "gem_rondheid": 0.883,
+        "grootste_aandeel_van_blad": 0.0082
+      },
+      "wit_grijs": {
+        "aantal": 1,
+        "aandeel_van_blad": 0.0074,
+        "gem_rondheid": 0.445,
+        "grootste_aandeel_van_blad": 0.0074
+      }
+    },
+    "vruchten_bloemen": {
+      "rood": {
+        "aantal": 3,
+        "opp_aandeel": 0.0213,
+        "gem_rondheid": 0.084,
+        "gem_langwerpigheid": 1.01,
+        "grootste_aandeel": 0.0072
+      },
+      "oranje": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "paars": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "roze": {
+        "aantal": 4,
+        "opp_aandeel": 0.0053,
+        "gem_rondheid": 0.032,
+        "gem_langwerpigheid": 1.31,
+        "grootste_aandeel": 0.0016
+      }
+    },
+    "langwerpige_donkergroene_structuren": {
+      "aantal": 0
+    },
+    "bladvorm": {
+      "aantal_bladsegmenten": 1,
+      "gem_soliditeit": 0.499,
+      "gem_extent": 0.354,
+      "gem_aspect": 1.04,
+      "gem_kartelindex": 1.994
+    },
+    "textuur": {
+      "laplace_variantie": 767.9,
+      "lokale_spreiding": 12.01,
+      "randdichtheid": 0.1039
+    },
+    "samenvatting": "Groene plantbedekking 6% van het beeld. 1 bruine vlek(ken), 0.8% van het blad. 1 witte/grijze vlek(ken), 0.7% van het blad. 3 rood object(en), rondheid 0.08, 2.1% van het beeld. 4 roze object(en), rondheid 0.03, 0.5% van het beeld."
+  },
+  "tomaat_gezond_dag3.jpg": {
+    "beeld": {
+      "breedte_px": 640,
+      "hoogte_px": 480,
+      "gem_helderheid": 103.5
+    },
+    "plant": {
+      "bedekking": 0.1614,
+      "bbox": {
+        "x": 0.256,
+        "y": 0.156,
+        "breedte": 0.48,
+        "hoogte": 0.667
+      },
+      "gem_tint": 57.3,
+      "gem_verzadiging": 182.1,
+      "gem_helderheid": 144.4,
+      "donkergroen_aandeel": 0.041
+    },
+    "kleuren_totaal": {
+      "groen": 0.1605,
+      "geel": 0.0002,
+      "oranje": 0.0007,
+      "rood": 0.0141,
+      "roze": 0.0,
+      "paars": 0.0,
+      "bruin": 0.824,
+      "wit_grijs": 0.0,
+      "donker": 0.0
+    },
+    "kleuren_in_plant": {
+      "groen": 0.9144,
+      "geel": 0.001,
+      "bruin": 0.029,
+      "wit_grijs": 0.0
+    },
+    "zones": [
+      {
+        "zone": "rij1_kolom1",
+        "groen": 0.0086,
+        "geel": 0.0,
+        "bruin": 0.9892,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.3,
+        "gem_verzadiging": 95.5,
+        "gem_helderheid": 99.3
+      },
+      {
+        "zone": "rij1_kolom2",
+        "groen": 0.2215,
+        "geel": 0.0,
+        "bruin": 0.7734,
+        "wit_grijs": 0.0,
+        "gem_tint": 22.6,
+        "gem_verzadiging": 113.1,
+        "gem_helderheid": 110.1
+      },
+      {
+        "zone": "rij1_kolom3",
+        "groen": 0.0221,
+        "geel": 0.0,
+        "bruin": 0.9755,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.9,
+        "gem_verzadiging": 96.7,
+        "gem_helderheid": 99.9
+      },
+      {
+        "zone": "rij2_kolom1",
+        "groen": 0.0939,
+        "geel": 0.0,
+        "bruin": 0.9031,
+        "wit_grijs": 0.0,
+        "gem_tint": 17.1,
+        "gem_verzadiging": 102.9,
+        "gem_helderheid": 98.9
+      },
+      {
+        "zone": "rij2_kolom2",
+        "groen": 0.8464,
+        "geel": 0.0016,
+        "bruin": 0.0388,
+        "wit_grijs": 0.0,
+        "gem_tint": 51.8,
+        "gem_verzadiging": 185.4,
+        "gem_helderheid": 149.7
+      },
+      {
+        "zone": "rij2_kolom3",
+        "groen": 0.0599,
+        "geel": 0.0,
+        "bruin": 0.937,
+        "wit_grijs": 0.0,
+        "gem_tint": 15.6,
+        "gem_verzadiging": 99.9,
+        "gem_helderheid": 96.7
+      },
+      {
+        "zone": "rij3_kolom1",
+        "groen": 0.0001,
+        "geel": 0.0,
+        "bruin": 0.9981,
+        "wit_grijs": 0.0,
+        "gem_tint": 12.9,
+        "gem_verzadiging": 95.0,
+        "gem_helderheid": 88.9
+      },
+      {
+        "zone": "rij3_kolom2",
+        "groen": 0.1941,
+        "geel": 0.0,
+        "bruin": 0.8012,
+        "wit_grijs": 0.0,
+        "gem_tint": 21.4,
+        "gem_verzadiging": 111.2,
+        "gem_helderheid": 99.2
+      },
+      {
+        "zone": "rij3_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9978,
+        "wit_grijs": 0.0,
+        "gem_tint": 12.9,
+        "gem_verzadiging": 94.9,
+        "gem_helderheid": 88.8
+      }
+    ],
+    "vlekken": {
+      "geel": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      },
+      "bruin": {
+        "aantal": 1,
+        "aandeel_van_blad": 0.0049,
+        "gem_rondheid": 0.475,
+        "grootste_aandeel_van_blad": 0.0049
+      },
+      "wit_grijs": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      }
+    },
+    "vruchten_bloemen": {
+      "rood": {
+        "aantal": 4,
+        "opp_aandeel": 0.0121,
+        "gem_rondheid": 0.884,
+        "gem_langwerpigheid": 1.02,
+        "grootste_aandeel": 0.0032
+      },
+      "oranje": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "paars": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "roze": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      }
+    },
+    "langwerpige_donkergroene_structuren": {
+      "aantal": 0
+    },
+    "bladvorm": {
+      "aantal_bladsegmenten": 1,
+      "gem_soliditeit": 0.749,
+      "gem_extent": 0.533,
+      "gem_aspect": 1.05,
+      "gem_kartelindex": 1.691
+    },
+    "textuur": {
+      "laplace_variantie": 212.2,
+      "lokale_spreiding": 5.68,
+      "randdichtheid": 0.0814
+    },
+    "samenvatting": "Groene plantbedekking 16% van het beeld. 1 bruine vlek(ken), 0.5% van het blad. 4 rood object(en), rondheid 0.88, 1.2% van het beeld."
+  },
+  "kasrondgang.mp4 (frame op 0 s)": {
+    "beeld": {
+      "breedte_px": 640,
+      "hoogte_px": 480,
+      "gem_helderheid": 98.4
+    },
+    "plant": {
+      "bedekking": 0.1223,
+      "bbox": {
+        "x": 0.169,
+        "y": 0.285,
+        "breedte": 0.831,
+        "hoogte": 0.519
+      },
+      "gem_tint": 57.1,
+      "gem_verzadiging": 183.6,
+      "gem_helderheid": 145.6,
+      "donkergroen_aandeel": 0.0516
+    },
+    "kleuren_totaal": {
+      "groen": 0.1217,
+      "geel": 0.0003,
+      "oranje": 0.0,
+      "rood": 0.0005,
+      "roze": 0.0,
+      "paars": 0.0,
+      "bruin": 0.8766,
+      "wit_grijs": 0.0,
+      "donker": 0.0
+    },
+    "kleuren_in_plant": {
+      "groen": 0.9593,
+      "geel": 0.0027,
+      "bruin": 0.0341,
+      "wit_grijs": 0.0
+    },
+    "zones": [
+      {
+        "zone": "rij1_kolom1",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9997,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.6,
+        "gem_verzadiging": 98.5,
+        "gem_helderheid": 96.8
+      },
+      {
+        "zone": "rij1_kolom2",
+        "groen": 0.0237,
+        "geel": 0.0,
+        "bruin": 0.9755,
+        "wit_grijs": 0.0,
+        "gem_tint": 14.8,
+        "gem_verzadiging": 100.1,
+        "gem_helderheid": 97.5
+      },
+      {
+        "zone": "rij1_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9998,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.6,
+        "gem_verzadiging": 98.1,
+        "gem_helderheid": 96.8
+      },
+      {
+        "zone": "rij2_kolom1",
+        "groen": 0.2497,
+        "geel": 0.0,
+        "bruin": 0.7477,
+        "wit_grijs": 0.0,
+        "gem_tint": 24.5,
+        "gem_verzadiging": 119.2,
+        "gem_helderheid": 104.5
+      },
+      {
+        "zone": "rij2_kolom2",
+        "groen": 0.5847,
+        "geel": 0.0,
+        "bruin": 0.4127,
+        "wit_grijs": 0.0,
+        "gem_tint": 39.7,
+        "gem_verzadiging": 151.5,
+        "gem_helderheid": 119.2
+      },
+      {
+        "zone": "rij2_kolom3",
+        "groen": 0.1,
+        "geel": 0.0031,
+        "bruin": 0.8955,
+        "wit_grijs": 0.0,
+        "gem_tint": 17.7,
+        "gem_verzadiging": 104.7,
+        "gem_helderheid": 101.6
+      },
+      {
+        "zone": "rij3_kolom1",
+        "groen": 0.0178,
+        "geel": 0.0,
+        "bruin": 0.9815,
+        "wit_grijs": 0.0,
+        "gem_tint": 14.3,
+        "gem_verzadiging": 99.6,
+        "gem_helderheid": 87.8
+      },
+      {
+        "zone": "rij3_kolom2",
+        "groen": 0.0902,
+        "geel": 0.0,
+        "bruin": 0.9076,
+        "wit_grijs": 0.0,
+        "gem_tint": 17.5,
+        "gem_verzadiging": 106.0,
+        "gem_helderheid": 91.8
+      },
+      {
+        "zone": "rij3_kolom3",
+        "groen": 0.0299,
+        "geel": 0.0,
+        "bruin": 0.9685,
+        "wit_grijs": 0.0,
+        "gem_tint": 14.9,
+        "gem_verzadiging": 100.4,
+        "gem_helderheid": 89.4
+      }
+    ],
+    "vlekken": {
+      "geel": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      },
+      "bruin": {
+        "aantal": 3,
+        "aandeel_van_blad": 0.0131,
+        "gem_rondheid": 0.432,
+        "grootste_aandeel_van_blad": 0.0045
+      },
+      "wit_grijs": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      }
+    },
+    "vruchten_bloemen": {
+      "rood": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "oranje": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "paars": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "roze": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      }
+    },
+    "langwerpige_donkergroene_structuren": {
+      "aantal": 0
+    },
+    "bladvorm": {
+      "aantal_bladsegmenten": 3,
+      "gem_soliditeit": 0.84,
+      "gem_extent": 0.541,
+      "gem_aspect": 1.91,
+      "gem_kartelindex": 1.221
+    },
+    "textuur": {
+      "laplace_variantie": 176.9,
+      "lokale_spreiding": 5.5,
+      "randdichtheid": 0.0808
+    },
+    "samenvatting": "Groene plantbedekking 12% van het beeld. 3 bruine vlek(ken), 1.3% van het blad."
+  },
+  "plant_met_marker.jpg": {
+    "beeld": {
+      "breedte_px": 640,
+      "hoogte_px": 480,
+      "gem_helderheid": 102.1
+    },
+    "plant": {
+      "bedekking": 0.1194,
+      "bbox": {
+        "x": 0.192,
+        "y": 0.25,
+        "breedte": 0.406,
+        "hoogte": 0.517
+      },
+      "gem_tint": 57.3,
+      "gem_verzadiging": 181.9,
+      "gem_helderheid": 143.1,
+      "donkergroen_aandeel": 0.0461
+    },
+    "kleuren_totaal": {
+      "groen": 0.1187,
+      "geel": 0.0,
+      "oranje": 0.0,
+      "rood": 0.0006,
+      "roze": 0.0,
+      "paars": 0.0,
+      "bruin": 0.8025,
+      "wit_grijs": 0.0384,
+      "donker": 0.0378
+    },
+    "kleuren_in_plant": {
+      "groen": 0.9646,
+      "geel": 0.0,
+      "bruin": 0.032,
+      "wit_grijs": 0.0
+    },
+    "zones": [
+      {
+        "zone": "rij1_kolom1",
+        "groen": 0.0023,
+        "geel": 0.0,
+        "bruin": 0.9973,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.0,
+        "gem_verzadiging": 94.9,
+        "gem_helderheid": 99.1
+      },
+      {
+        "zone": "rij1_kolom2",
+        "groen": 0.0667,
+        "geel": 0.0,
+        "bruin": 0.9311,
+        "wit_grijs": 0.0,
+        "gem_tint": 15.9,
+        "gem_verzadiging": 100.4,
+        "gem_helderheid": 101.3
+      },
+      {
+        "zone": "rij1_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.4316,
+        "wit_grijs": 0.2492,
+        "gem_tint": 12.2,
+        "gem_verzadiging": 43.0,
+        "gem_helderheid": 107.3
+      },
+      {
+        "zone": "rij2_kolom1",
+        "groen": 0.2004,
+        "geel": 0.0,
+        "bruin": 0.7971,
+        "wit_grijs": 0.0,
+        "gem_tint": 21.8,
+        "gem_verzadiging": 112.2,
+        "gem_helderheid": 102.6
+      },
+      {
+        "zone": "rij2_kolom2",
+        "groen": 0.6738,
+        "geel": 0.0,
+        "bruin": 0.3239,
+        "wit_grijs": 0.0,
+        "gem_tint": 43.3,
+        "gem_verzadiging": 154.8,
+        "gem_helderheid": 129.4
+      },
+      {
+        "zone": "rij2_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.8716,
+        "wit_grijs": 0.0955,
+        "gem_tint": 13.5,
+        "gem_verzadiging": 82.8,
+        "gem_helderheid": 106.1
+      },
+      {
+        "zone": "rij3_kolom1",
+        "groen": 0.0054,
+        "geel": 0.0,
+        "bruin": 0.994,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.2,
+        "gem_verzadiging": 95.3,
+        "gem_helderheid": 89.0
+      },
+      {
+        "zone": "rij3_kolom2",
+        "groen": 0.121,
+        "geel": 0.0,
+        "bruin": 0.8769,
+        "wit_grijs": 0.0,
+        "gem_tint": 18.3,
+        "gem_verzadiging": 105.1,
+        "gem_helderheid": 95.2
+      },
+      {
+        "zone": "rij3_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9995,
+        "wit_grijs": 0.0,
+        "gem_tint": 12.9,
+        "gem_verzadiging": 94.9,
+        "gem_helderheid": 88.8
+      }
+    ],
+    "vlekken": {
+      "geel": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      },
+      "bruin": {
+        "aantal": 2,
+        "aandeel_van_blad": 0.0073,
+        "gem_rondheid": 0.402,
+        "grootste_aandeel_van_blad": 0.0039
+      },
+      "wit_grijs": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      }
+    },
+    "vruchten_bloemen": {
+      "rood": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "oranje": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "paars": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "roze": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      }
+    },
+    "langwerpige_donkergroene_structuren": {
+      "aantal": 0
+    },
+    "bladvorm": {
+      "aantal_bladsegmenten": 1,
+      "gem_soliditeit": 0.804,
+      "gem_extent": 0.561,
+      "gem_aspect": 1.05,
+      "gem_kartelindex": 1.508
+    },
+    "textuur": {
+      "laplace_variantie": 134.7,
+      "lokale_spreiding": 5.06,
+      "randdichtheid": 0.0805
+    },
+    "samenvatting": "Groene plantbedekking 12% van het beeld. 2 bruine vlek(ken), 0.7% van het blad."
+  },
+  "paprika_bruine_necrose.jpg": {
+    "beeld": {
+      "breedte_px": 640,
+      "hoogte_px": 480,
+      "gem_helderheid": 96.3
+    },
+    "plant": {
+      "bedekking": 0.1038,
+      "bbox": {
+        "x": 0.259,
+        "y": 0.208,
+        "breedte": 0.434,
+        "hoogte": 0.531
+      },
+      "gem_tint": 56.4,
+      "gem_verzadiging": 181.5,
+      "gem_helderheid": 104.5,
+      "donkergroen_aandeel": 0.579
+    },
+    "kleuren_totaal": {
+      "groen": 0.1031,
+      "geel": 0.0,
+      "oranje": 0.0004,
+      "rood": 0.0163,
+      "roze": 0.0,
+      "paars": 0.0,
+      "bruin": 0.8805,
+      "wit_grijs": 0.0,
+      "donker": 0.0
+    },
+    "kleuren_in_plant": {
+      "groen": 0.785,
+      "geel": 0.0,
+      "bruin": 0.1048,
+      "wit_grijs": 0.0
+    },
+    "zones": [
+      {
+        "zone": "rij1_kolom1",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9976,
+        "wit_grijs": 0.0,
+        "gem_tint": 12.9,
+        "gem_verzadiging": 94.9,
+        "gem_helderheid": 99.1
+      },
+      {
+        "zone": "rij1_kolom2",
+        "groen": 0.1966,
+        "geel": 0.0,
+        "bruin": 0.8003,
+        "wit_grijs": 0.0,
+        "gem_tint": 21.7,
+        "gem_verzadiging": 112.4,
+        "gem_helderheid": 99.9
+      },
+      {
+        "zone": "rij1_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9987,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.0,
+        "gem_verzadiging": 95.1,
+        "gem_helderheid": 99.0
+      },
+      {
+        "zone": "rij2_kolom1",
+        "groen": 0.1046,
+        "geel": 0.0,
+        "bruin": 0.8936,
+        "wit_grijs": 0.0,
+        "gem_tint": 17.6,
+        "gem_verzadiging": 104.6,
+        "gem_helderheid": 94.6
+      },
+      {
+        "zone": "rij2_kolom2",
+        "groen": 0.5794,
+        "geel": 0.0,
+        "bruin": 0.2893,
+        "wit_grijs": 0.0,
+        "gem_tint": 38.4,
+        "gem_verzadiging": 170.0,
+        "gem_helderheid": 112.3
+      },
+      {
+        "zone": "rij2_kolom3",
+        "groen": 0.0144,
+        "geel": 0.0,
+        "bruin": 0.9832,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.5,
+        "gem_verzadiging": 95.6,
+        "gem_helderheid": 94.1
+      },
+      {
+        "zone": "rij3_kolom1",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9981,
+        "wit_grijs": 0.0,
+        "gem_tint": 12.9,
+        "gem_verzadiging": 95.1,
+        "gem_helderheid": 88.9
+      },
+      {
+        "zone": "rij3_kolom2",
+        "groen": 0.0344,
+        "geel": 0.0,
+        "bruin": 0.9632,
+        "wit_grijs": 0.0,
+        "gem_tint": 14.5,
+        "gem_verzadiging": 97.9,
+        "gem_helderheid": 89.7
+      },
+      {
+        "zone": "rij3_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9985,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.0,
+        "gem_verzadiging": 94.9,
+        "gem_helderheid": 88.8
+      }
+    ],
+    "vlekken": {
+      "geel": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      },
+      "bruin": {
+        "aantal": 9,
+        "aandeel_van_blad": 0.0918,
+        "gem_rondheid": 0.671,
+        "grootste_aandeel_van_blad": 0.0164
+      },
+      "wit_grijs": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      }
+    },
+    "vruchten_bloemen": {
+      "rood": {
+        "aantal": 2,
+        "opp_aandeel": 0.0138,
+        "gem_rondheid": 0.551,
+        "gem_langwerpigheid": 1.21,
+        "grootste_aandeel": 0.0093
+      },
+      "oranje": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "paars": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "roze": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      }
+    },
+    "langwerpige_donkergroene_structuren": {
+      "aantal": 0
+    },
+    "bladvorm": {
+      "aantal_bladsegmenten": 1,
+      "gem_soliditeit": 0.779,
+      "gem_extent": 0.544,
+      "gem_aspect": 1.09,
+      "gem_kartelindex": 1.608
+    },
+    "textuur": {
+      "laplace_variantie": 162.9,
+      "lokale_spreiding": 4.71,
+      "randdichtheid": 0.0394
+    },
+    "samenvatting": "Groene plantbedekking 10% van het beeld. 9 bruine vlek(ken), 9.2% van het blad. 2 rood object(en), rondheid 0.55, 1.4% van het beeld."
+  },
+  "kasrondgang_kort.mov (frame op 1 s)": {
+    "beeld": {
+      "breedte_px": 640,
+      "hoogte_px": 480,
+      "gem_helderheid": 105.3
+    },
+    "plant": {
+      "bedekking": 0.3284,
+      "bbox": {
+        "x": 0.0,
+        "y": 0.158,
+        "breedte": 1.0,
+        "hoogte": 0.715
+      },
+      "gem_tint": 56.8,
+      "gem_verzadiging": 183.9,
+      "gem_helderheid": 131.9,
+      "donkergroen_aandeel": 0.4728
+    },
+    "kleuren_totaal": {
+      "groen": 0.3269,
+      "geel": 0.0033,
+      "oranje": 0.0,
+      "rood": 0.0004,
+      "roze": 0.0,
+      "paars": 0.0,
+      "bruin": 0.6681,
+      "wit_grijs": 0.0,
+      "donker": 0.0
+    },
+    "kleuren_in_plant": {
+      "groen": 0.9707,
+      "geel": 0.0093,
+      "bruin": 0.018,
+      "wit_grijs": 0.0
+    },
+    "zones": [
+      {
+        "zone": "rij1_kolom1",
+        "groen": 0.0467,
+        "geel": 0.0,
+        "bruin": 0.9523,
+        "wit_grijs": 0.0,
+        "gem_tint": 15.5,
+        "gem_verzadiging": 100.9,
+        "gem_helderheid": 100.7
+      },
+      {
+        "zone": "rij1_kolom2",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9996,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.6,
+        "gem_verzadiging": 97.9,
+        "gem_helderheid": 96.8
+      },
+      {
+        "zone": "rij1_kolom3",
+        "groen": 0.2454,
+        "geel": 0.0,
+        "bruin": 0.7516,
+        "wit_grijs": 0.0,
+        "gem_tint": 24.5,
+        "gem_verzadiging": 119.8,
+        "gem_helderheid": 99.8
+      },
+      {
+        "zone": "rij2_kolom1",
+        "groen": 0.7667,
+        "geel": 0.026,
+        "bruin": 0.2045,
+        "wit_grijs": 0.0,
+        "gem_tint": 46.7,
+        "gem_verzadiging": 160.2,
+        "gem_helderheid": 164.3
+      },
+      {
+        "zone": "rij2_kolom2",
+        "groen": 0.2343,
+        "geel": 0.0,
+        "bruin": 0.7637,
+        "wit_grijs": 0.0,
+        "gem_tint": 23.5,
+        "gem_verzadiging": 118.3,
+        "gem_helderheid": 94.9
+      },
+      {
+        "zone": "rij2_kolom3",
+        "groen": 0.9859,
+        "geel": 0.0,
+        "bruin": 0.0133,
+        "wit_grijs": 0.0,
+        "gem_tint": 57.2,
+        "gem_verzadiging": 190.5,
+        "gem_helderheid": 103.8
+      },
+      {
+        "zone": "rij3_kolom1",
+        "groen": 0.2424,
+        "geel": 0.0033,
+        "bruin": 0.7518,
+        "wit_grijs": 0.0,
+        "gem_tint": 23.8,
+        "gem_verzadiging": 116.6,
+        "gem_helderheid": 108.9
+      },
+      {
+        "zone": "rij3_kolom2",
+        "groen": 0.0628,
+        "geel": 0.0,
+        "bruin": 0.9363,
+        "wit_grijs": 0.0,
+        "gem_tint": 16.0,
+        "gem_verzadiging": 103.4,
+        "gem_helderheid": 86.9
+      },
+      {
+        "zone": "rij3_kolom3",
+        "groen": 0.3552,
+        "geel": 0.0,
+        "bruin": 0.6421,
+        "wit_grijs": 0.0,
+        "gem_tint": 28.9,
+        "gem_verzadiging": 130.2,
+        "gem_helderheid": 92.1
+      }
+    ],
+    "vlekken": {
+      "geel": {
+        "aantal": 2,
+        "aandeel_van_blad": 0.0028,
+        "gem_rondheid": 0.481,
+        "grootste_aandeel_van_blad": 0.0015
+      },
+      "bruin": {
+        "aantal": 1,
+        "aandeel_van_blad": 0.0067,
+        "gem_rondheid": 0.46,
+        "grootste_aandeel_van_blad": 0.0067
+      },
+      "wit_grijs": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      }
+    },
+    "vruchten_bloemen": {
+      "rood": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "oranje": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "paars": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "roze": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      }
+    },
+    "langwerpige_donkergroene_structuren": {
+      "aantal": 0
+    },
+    "bladvorm": {
+      "aantal_bladsegmenten": 2,
+      "gem_soliditeit": 0.807,
+      "gem_extent": 0.609,
+      "gem_aspect": 1.23,
+      "gem_kartelindex": 1.412
+    },
+    "textuur": {
+      "laplace_variantie": 134.9,
+      "lokale_spreiding": 4.27,
+      "randdichtheid": 0.0385
+    },
+    "samenvatting": "Groene plantbedekking 33% van het beeld. 2 gele vlek(ken), 0.3% van het blad. 1 bruine vlek(ken), 0.7% van het blad."
+  },
+  "kasrondgang.mp4 (frame op 1 s)": {
+    "beeld": {
+      "breedte_px": 640,
+      "hoogte_px": 480,
+      "gem_helderheid": 106.7
+    },
+    "plant": {
+      "bedekking": 0.1646,
+      "bbox": {
+        "x": 0.0,
+        "y": 0.244,
+        "breedte": 0.887,
+        "hoogte": 0.581
+      },
+      "gem_tint": 55.5,
+      "gem_verzadiging": 173.0,
+      "gem_helderheid": 179.4,
+      "donkergroen_aandeel": 0.029
+    },
+    "kleuren_totaal": {
+      "groen": 0.1635,
+      "geel": 0.0039,
+      "oranje": 0.0,
+      "rood": 0.0003,
+      "roze": 0.0,
+      "paars": 0.0,
+      "bruin": 0.8314,
+      "wit_grijs": 0.0,
+      "donker": 0.0
+    },
+    "kleuren_in_plant": {
+      "groen": 0.9604,
+      "geel": 0.023,
+      "bruin": 0.0149,
+      "wit_grijs": 0.0
+    },
+    "zones": [
+      {
+        "zone": "rij1_kolom1",
+        "groen": 0.0027,
+        "geel": 0.0,
+        "bruin": 0.997,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.7,
+        "gem_verzadiging": 97.9,
+        "gem_helderheid": 96.7
+      },
+      {
+        "zone": "rij1_kolom2",
+        "groen": 0.057,
+        "geel": 0.0,
+        "bruin": 0.9418,
+        "wit_grijs": 0.0,
+        "gem_tint": 16.0,
+        "gem_verzadiging": 101.8,
+        "gem_helderheid": 101.5
+      },
+      {
+        "zone": "rij1_kolom3",
+        "groen": 0.0238,
+        "geel": 0.0,
+        "bruin": 0.9755,
+        "wit_grijs": 0.0,
+        "gem_tint": 14.5,
+        "gem_verzadiging": 99.3,
+        "gem_helderheid": 98.9
+      },
+      {
+        "zone": "rij2_kolom1",
+        "groen": 0.0884,
+        "geel": 0.0,
+        "bruin": 0.9104,
+        "wit_grijs": 0.0,
+        "gem_tint": 17.1,
+        "gem_verzadiging": 104.8,
+        "gem_helderheid": 95.2
+      },
+      {
+        "zone": "rij2_kolom2",
+        "groen": 0.5861,
+        "geel": 0.0301,
+        "bruin": 0.3819,
+        "wit_grijs": 0.0,
+        "gem_tint": 38.5,
+        "gem_verzadiging": 145.5,
+        "gem_helderheid": 150.2
+      },
+      {
+        "zone": "rij2_kolom3",
+        "groen": 0.4081,
+        "geel": 0.0041,
+        "bruin": 0.5861,
+        "wit_grijs": 0.0,
+        "gem_tint": 30.8,
+        "gem_verzadiging": 128.5,
+        "gem_helderheid": 129.7
+      },
+      {
+        "zone": "rij3_kolom1",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9999,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.3,
+        "gem_verzadiging": 98.1,
+        "gem_helderheid": 86.8
+      },
+      {
+        "zone": "rij3_kolom2",
+        "groen": 0.2185,
+        "geel": 0.0007,
+        "bruin": 0.7789,
+        "wit_grijs": 0.0,
+        "gem_tint": 23.0,
+        "gem_verzadiging": 114.9,
+        "gem_helderheid": 105.7
+      },
+      {
+        "zone": "rij3_kolom3",
+        "groen": 0.0869,
+        "geel": 0.0004,
+        "bruin": 0.9117,
+        "wit_grijs": 0.0,
+        "gem_tint": 16.9,
+        "gem_verzadiging": 104.0,
+        "gem_helderheid": 95.5
+      }
+    ],
+    "vlekken": {
+      "geel": {
+        "aantal": 2,
+        "aandeel_van_blad": 0.0058,
+        "gem_rondheid": 0.635,
+        "grootste_aandeel_van_blad": 0.003
+      },
+      "bruin": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      },
+      "wit_grijs": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      }
+    },
+    "vruchten_bloemen": {
+      "rood": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "oranje": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "paars": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "roze": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      }
+    },
+    "langwerpige_donkergroene_structuren": {
+      "aantal": 0
+    },
+    "bladvorm": {
+      "aantal_bladsegmenten": 2,
+      "gem_soliditeit": 0.763,
+      "gem_extent": 0.573,
+      "gem_aspect": 2.18,
+      "gem_kartelindex": 1.302
+    },
+    "textuur": {
+      "laplace_variantie": 294.8,
+      "lokale_spreiding": 7.19,
+      "randdichtheid": 0.0844
+    },
+    "samenvatting": "Groene plantbedekking 16% van het beeld. 2 gele vlek(ken), 0.6% van het blad."
+  },
+  "kasrondgang.mp4 (frame op 2 s)": {
+    "beeld": {
+      "breedte_px": 640,
+      "hoogte_px": 480,
+      "gem_helderheid": 106.6
+    },
+    "plant": {
+      "bedekking": 0.3237,
+      "bbox": {
+        "x": 0.0,
+        "y": 0.133,
+        "breedte": 1.0,
+        "hoogte": 0.765
+      },
+      "gem_tint": 56.6,
+      "gem_verzadiging": 182.4,
+      "gem_helderheid": 135.9,
+      "donkergroen_aandeel": 0.4241
+    },
+    "kleuren_totaal": {
+      "groen": 0.3222,
+      "geel": 0.0036,
+      "oranje": 0.0,
+      "rood": 0.0004,
+      "roze": 0.0,
+      "paars": 0.0,
+      "bruin": 0.6725,
+      "wit_grijs": 0.0,
+      "donker": 0.0
+    },
+    "kleuren_in_plant": {
+      "groen": 0.9695,
+      "geel": 0.0108,
+      "bruin": 0.0175,
+      "wit_grijs": 0.0
+    },
+    "zones": [
+      {
+        "zone": "rij1_kolom1",
+        "groen": 0.0803,
+        "geel": 0.0,
+        "bruin": 0.9182,
+        "wit_grijs": 0.0,
+        "gem_tint": 17.1,
+        "gem_verzadiging": 103.8,
+        "gem_helderheid": 103.7
+      },
+      {
+        "zone": "rij1_kolom2",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.9999,
+        "wit_grijs": 0.0,
+        "gem_tint": 13.5,
+        "gem_verzadiging": 97.9,
+        "gem_helderheid": 96.8
+      },
+      {
+        "zone": "rij1_kolom3",
+        "groen": 0.3169,
+        "geel": 0.0,
+        "bruin": 0.6797,
+        "wit_grijs": 0.0,
+        "gem_tint": 27.6,
+        "gem_verzadiging": 126.6,
+        "gem_helderheid": 99.5
+      },
+      {
+        "zone": "rij2_kolom1",
+        "groen": 0.8078,
+        "geel": 0.0312,
+        "bruin": 0.1596,
+        "wit_grijs": 0.0,
+        "gem_tint": 48.1,
+        "gem_verzadiging": 163.1,
+        "gem_helderheid": 170.8
+      },
+      {
+        "zone": "rij2_kolom2",
+        "groen": 0.0325,
+        "geel": 0.0,
+        "bruin": 0.9668,
+        "wit_grijs": 0.0,
+        "gem_tint": 14.6,
+        "gem_verzadiging": 99.6,
+        "gem_helderheid": 94.4
+      },
+      {
+        "zone": "rij2_kolom3",
+        "groen": 0.9238,
+        "geel": 0.0,
+        "bruin": 0.0743,
+        "wit_grijs": 0.0,
+        "gem_tint": 54.4,
+        "gem_verzadiging": 183.4,
+        "gem_helderheid": 103.8
+      },
+      {
+        "zone": "rij3_kolom1",
+        "groen": 0.2446,
+        "geel": 0.001,
+        "bruin": 0.752,
+        "wit_grijs": 0.0,
+        "gem_tint": 23.9,
+        "gem_verzadiging": 116.5,
+        "gem_helderheid": 109.1
+      },
+      {
+        "zone": "rij3_kolom2",
+        "groen": 0.0235,
+        "geel": 0.0,
+        "bruin": 0.9757,
+        "wit_grijs": 0.0,
+        "gem_tint": 14.3,
+        "gem_verzadiging": 100.0,
+        "gem_helderheid": 86.8
+      },
+      {
+        "zone": "rij3_kolom3",
+        "groen": 0.4673,
+        "geel": 0.0,
+        "bruin": 0.5295,
+        "wit_grijs": 0.0,
+        "gem_tint": 34.0,
+        "gem_verzadiging": 140.4,
+        "gem_helderheid": 94.2
+      }
+    ],
+    "vlekken": {
+      "geel": {
+        "aantal": 2,
+        "aandeel_van_blad": 0.003,
+        "gem_rondheid": 0.693,
+        "grootste_aandeel_van_blad": 0.0016
+      },
+      "bruin": {
+        "aantal": 3,
+        "aandeel_van_blad": 0.0068,
+        "gem_rondheid": 0.403,
+        "grootste_aandeel_van_blad": 0.0031
+      },
+      "wit_grijs": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      }
+    },
+    "vruchten_bloemen": {
+      "rood": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "oranje": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "paars": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "roze": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      }
+    },
+    "langwerpige_donkergroene_structuren": {
+      "aantal": 0
+    },
+    "bladvorm": {
+      "aantal_bladsegmenten": 2,
+      "gem_soliditeit": 0.822,
+      "gem_extent": 0.642,
+      "gem_aspect": 1.36,
+      "gem_kartelindex": 1.371
+    },
+    "textuur": {
+      "laplace_variantie": 143.6,
+      "lokale_spreiding": 4.37,
+      "randdichtheid": 0.0367
+    },
+    "samenvatting": "Groene plantbedekking 32% van het beeld. 2 gele vlek(ken), 0.3% van het blad. 3 bruine vlek(ken), 0.7% van het blad."
+  },
+  "kasrondgang.mp4 (frame op 3 s)": {
+    "beeld": {
+      "breedte_px": 640,
+      "hoogte_px": 480,
+      "gem_helderheid": 103.2
+    },
+    "plant": {
+      "bedekking": 0.3629,
+      "bbox": {
+        "x": 0.119,
+        "y": 0.133,
+        "breedte": 0.881,
+        "hoogte": 0.762
+      },
+      "gem_tint": 57.4,
+      "gem_verzadiging": 187.2,
+      "gem_helderheid": 121.1,
+      "donkergroen_aandeel": 0.4511
+    },
+    "kleuren_totaal": {
+      "groen": 0.3621,
+      "geel": 0.0001,
+      "oranje": 0.0004,
+      "rood": 0.0066,
+      "roze": 0.0,
+      "paars": 0.0,
+      "bruin": 0.6293,
+      "wit_grijs": 0.0,
+      "donker": 0.0
+    },
+    "kleuren_in_plant": {
+      "groen": 0.9637,
+      "geel": 0.0004,
+      "bruin": 0.0165,
+      "wit_grijs": 0.0
+    },
+    "zones": [
+      {
+        "zone": "rij1_kolom1",
+        "groen": 0.1812,
+        "geel": 0.0,
+        "bruin": 0.8168,
+        "wit_grijs": 0.0,
+        "gem_tint": 21.6,
+        "gem_verzadiging": 115.4,
+        "gem_helderheid": 96.9
+      },
+      {
+        "zone": "rij1_kolom2",
+        "groen": 0.14,
+        "geel": 0.0,
+        "bruin": 0.8585,
+        "wit_grijs": 0.0,
+        "gem_tint": 19.8,
+        "gem_verzadiging": 109.6,
+        "gem_helderheid": 99.5
+      },
+      {
+        "zone": "rij1_kolom3",
+        "groen": 0.2138,
+        "geel": 0.0,
+        "bruin": 0.7846,
+        "wit_grijs": 0.0,
+        "gem_tint": 23.0,
+        "gem_verzadiging": 115.7,
+        "gem_helderheid": 109.0
+      },
+      {
+        "zone": "rij2_kolom1",
+        "groen": 0.4683,
+        "geel": 0.0,
+        "bruin": 0.5297,
+        "wit_grijs": 0.0,
+        "gem_tint": 34.1,
+        "gem_verzadiging": 140.6,
+        "gem_helderheid": 97.6
+      },
+      {
+        "zone": "rij2_kolom2",
+        "groen": 0.6721,
+        "geel": 0.0,
+        "bruin": 0.3253,
+        "wit_grijs": 0.0,
+        "gem_tint": 43.0,
+        "gem_verzadiging": 159.7,
+        "gem_helderheid": 100.4
+      },
+      {
+        "zone": "rij2_kolom3",
+        "groen": 0.7611,
+        "geel": 0.0012,
+        "bruin": 0.184,
+        "wit_grijs": 0.0,
+        "gem_tint": 47.2,
+        "gem_verzadiging": 170.2,
+        "gem_helderheid": 142.0
+      },
+      {
+        "zone": "rij3_kolom1",
+        "groen": 0.318,
+        "geel": 0.0,
+        "bruin": 0.6794,
+        "wit_grijs": 0.0,
+        "gem_tint": 27.4,
+        "gem_verzadiging": 127.4,
+        "gem_helderheid": 90.3
+      },
+      {
+        "zone": "rij3_kolom2",
+        "groen": 0.1947,
+        "geel": 0.0,
+        "bruin": 0.803,
+        "wit_grijs": 0.0,
+        "gem_tint": 22.0,
+        "gem_verzadiging": 114.8,
+        "gem_helderheid": 90.4
+      },
+      {
+        "zone": "rij3_kolom3",
+        "groen": 0.3084,
+        "geel": 0.0001,
+        "bruin": 0.6834,
+        "wit_grijs": 0.0,
+        "gem_tint": 27.3,
+        "gem_verzadiging": 126.7,
+        "gem_helderheid": 102.9
+      }
+    ],
+    "vlekken": {
+      "geel": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      },
+      "bruin": {
+        "aantal": 4,
+        "aandeel_van_blad": 0.0074,
+        "gem_rondheid": 0.424,
+        "grootste_aandeel_van_blad": 0.0027
+      },
+      "wit_grijs": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      }
+    },
+    "vruchten_bloemen": {
+      "rood": {
+        "aantal": 2,
+        "opp_aandeel": 0.0059,
+        "gem_rondheid": 0.895,
+        "gem_langwerpigheid": 1.03,
+        "grootste_aandeel": 0.003
+      },
+      "oranje": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "paars": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "roze": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      }
+    },
+    "langwerpige_donkergroene_structuren": {
+      "aantal": 0
+    },
+    "bladvorm": {
+      "aantal_bladsegmenten": 2,
+      "gem_soliditeit": 0.849,
+      "gem_extent": 0.606,
+      "gem_aspect": 1.4,
+      "gem_kartelindex": 1.362
+    },
+    "textuur": {
+      "laplace_variantie": 55.3,
+      "lokale_spreiding": 2.97,
+      "randdichtheid": 0.0233
+    },
+    "samenvatting": "Groene plantbedekking 36% van het beeld. 4 bruine vlek(ken), 0.7% van het blad. 2 rood object(en), rondheid 0.90, 0.6% van het beeld."
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "gps_foto": {
+    "code": "KAP1-RIJ3-VAK2",
+    "kap": 1,
+    "rij": 3,
+    "vak": 2,
+    "bron": "gps",
+    "gps": {
+      "lat": 52.000136,
+      "lon": 4.500018
+    },
+    "markers": [],
+    "melding": "Geen positiemarker herkend in het beeld. Positie grof bepaald uit EXIF-GPS (nauwkeurigheid enkele meters).",
+    "gps_plattegrond": {
+      "x_m": 1.2,
+      "y_m": 15.0,
+      "binnen_plattegrond": true,
+      "kap": 1,
+      "rij": 3,
+      "vak": 2,
+      "code": "KAP1-RIJ3-VAK2"
+    }
+  },
+  "heic": {
+    "code": "KAP3-RIJ8-VAK4",
+    "kap": 3,
+    "rij": 8,
+    "vak": 4,
+    "bron": "gps",
+    "gps": {
+      "lat": 52.000317,
+      "lon": 4.500333
+    },
+    "markers": [],
+    "melding": "Geen positiemarker herkend in het beeld. Positie grof bepaald uit EXIF-GPS (nauwkeurigheid enkele meters).",
+    "gps_plattegrond": {
+      "x_m": 22.8,
+      "y_m": 35.0,
+      "binnen_plattegrond": true,
+      "kap": 3,
+      "rij": 8,
+      "vak": 4,
+      "code": "KAP3-RIJ8-VAK4"
+    }
+  },
+  "zonder_gps": {
+    "code": null,
+    "kap": null,
+    "rij": null,
+    "vak": null,
+    "bron": "onbekend",
+    "gps": null,
+    "markers": [],
+    "melding": "Geen positiemarker herkend in het beeld. Geen GPS-gegevens in de EXIF van dit beeld. Positie onbekend: geef de positie handmatig op of fotografeer met een marker in beeld."
+  },
+  "marker": {
+    "code": "KAP2-RIJ14-VAK3",
+    "kap": 2,
+    "rij": 14,
+    "vak": 3,
+    "bron": "marker",
+    "gps": null,
+    "markers": [
+      {
+        "type": "aruco",
+        "marker_id": 167,
+        "kap": 2,
+        "rij": 14,
+        "vak": 3,
+        "code": "KAP2-RIJ14-VAK3",
+        "hoeken": [
+          [
+            590.0,
+            60.0
+          ],
+          [
+            739.0,
+            60.0
+          ],
+          [
+            739.0,
+            209.0
+          ],
+          [
+            590.0,
+            209.0
+          ]
+        ]
+      }
+    ],
+    "melding": "Geen GPS-gegevens in de EXIF van dit beeld."
+  }
+}

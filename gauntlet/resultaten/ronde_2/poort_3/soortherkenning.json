@@ -1,0 +1,38 @@
+{
+  "tomaat_gezond_dag1.jpg": {
+    "fout": "Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.",
+    "oorzaak": "Connection error: 403 Forbidden"
+  },
+  "tomaat_gezond_dag2.jpg": {
+    "fout": "Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.",
+    "oorzaak": "Connection error: 403 Forbidden"
+  },
+  "tomaat_gezond_dag3.jpg": {
+    "fout": "Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.",
+    "oorzaak": "Connection error: 403 Forbidden"
+  },
+  "tomaat_gele_vlekken.jpg": {
+    "fout": "Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.",
+    "oorzaak": "Connection error: 403 Forbidden"
+  },
+  "komkommer_meeldauw.png": {
+    "fout": "Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.",
+    "oorzaak": "Connection error: 403 Forbidden"
+  },
+  "paprika_bruine_necrose.jpg": {
+    "fout": "Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.",
+    "oorzaak": "Connection error: 403 Forbidden"
+  },
+  "aubergine_klein.heic": {
+    "fout": "Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.",
+    "oorzaak": "Connection error: 403 Forbidden"
+  },
+  "gerbera_bloem.jpg": {
+    "fout": "Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.",
+    "oorzaak": "Connection error: 403 Forbidden"
+  },
+  "plant_met_marker.jpg": {
+    "fout": "Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.",
+    "oorzaak": "Connection error: 403 Forbidden"
+  }
+}

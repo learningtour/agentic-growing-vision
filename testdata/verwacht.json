@@ -1,0 +1,86 @@
+{
+  "bestanden": {
+    "tomaat_gezond_dag1.jpg": {
+      "type": "foto",
+      "exif": true,
+      "gps": true,
+      "datum": "2026:09:01 09:30:00"
+    },
+    "tomaat_gezond_dag2.jpg": {
+      "type": "foto",
+      "exif": true,
+      "gps": true,
+      "datum": "2026:09:08 09:30:00"
+    },
+    "tomaat_gezond_dag3.jpg": {
+      "type": "foto",
+      "exif": true,
+      "gps": true,
+      "datum": "2026:09:15 09:30:00"
+    },
+    "tomaat_gele_vlekken.jpg": {
+      "type": "foto",
+      "exif": true,
+      "gps": true
+    },
+    "komkommer_meeldauw.png": {
+      "type": "foto",
+      "exif": false,
+      "gps": false
+    },
+    "paprika_bruine_necrose.jpg": {
+      "type": "foto",
+      "exif": true,
+      "gps": false
+    },
+    "aubergine_klein.heic": {
+      "type": "foto",
+      "exif": true,
+      "gps": true
+    },
+    "gerbera_bloem.jpg": {
+      "type": "foto",
+      "exif": true,
+      "gps": true
+    },
+    "plant_met_marker.jpg": {
+      "type": "foto",
+      "exif": true,
+      "gps": false,
+      "marker": true
+    },
+    "zonder_exif.jpg": {
+      "type": "foto",
+      "exif": false,
+      "gps": false
+    },
+    "corrupt.jpg": {
+      "type": "corrupt"
+    },
+    "kasrondgang.mp4": {
+      "type": "video",
+      "seconden": 4,
+      "verwachte_frames": 4
+    },
+    "kasrondgang_kort.mov": {
+      "type": "video",
+      "seconden": 2,
+      "verwachte_frames": 2
+    }
+  },
+  "gps": {
+    "tomaat_gezond_dag1.jpg": {
+      "lat": 52.000136,
+      "lon": 4.500018,
+      "code": "KAP1-RIJ3-VAK2"
+    },
+    "aubergine_klein.heic": {
+      "code": "KAP3-RIJ8-VAK4"
+    }
+  },
+  "marker": {
+    "bestand": "plant_met_marker.jpg",
+    "code": "KAP2-RIJ14-VAK3",
+    "marker_id": 167
+  }
+}

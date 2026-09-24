@@ -1,0 +1,28 @@
+{% extends "basis.html" %}
+{% block titel %}Wachtrij{% endblock %}
+{% block inhoud %}
+<h1>Wachtrij ({{ items|length }})</h1>
+{% if items %}
+<form method="post" action="{{ url_for('kasscan.analyseer') }}">
+  <p><button type="submit" class="knop">Analyseer alle beelden met Jev</button></p>
+  <table class="tabel">
+    <thead><tr><th>Beeld</th><th>Bestand</th><th>Bron</th><th>Plant</th><th>Positie (handmatig)</th><th>Toegevoegd</th><th></th></tr></thead>
+    <tbody>
+    {% for i in items %}
+    <tr data-item-id="{{ i.item_id }}" data-bron="{{ i.bron }}">
+      <td><img class="miniatuur" src="{{ url_for('kasscan.wachtrij_beeld', item_id=i.item_id) }}" alt="{{ i.bestandsnaam }}"></td>
+      <td>{{ i.bestandsnaam }}</td>
+      <td>{% if i.bron == 'videoframe' %}videoframe ({{ i.video_tijd_s }} s){% else %}foto{% endif %}</td>
+      <td>{{ i.plant_naam or '–' }}</td>
+      <td>{{ i.positie_handmatig or '–' }}</td>
+      <td>{{ i.toegevoegd|datum_nl }}</td>
+      <td><button type="submit" formaction="{{ url_for('kasscan.wachtrij_verwijder', item_id=i.item_id) }}" class="knop klein grijs-knop">Verwijderen</button></td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</form>
+{% else %}
+<p class="grijs">De wachtrij is leeg. <a href="{{ url_for('kasscan.inladen_pagina') }}">Beelden inladen</a>.</p>
+{% endif %}
+{% endblock %}

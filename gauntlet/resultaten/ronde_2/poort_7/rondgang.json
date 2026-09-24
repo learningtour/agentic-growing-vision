@@ -1,0 +1,96 @@
+{
+  "verwacht": [
+    "KAP2-RIJ13-VAK1",
+    "KAP2-RIJ13-VAK2",
+    "KAP2-RIJ13-VAK3",
+    "KAP2-RIJ13-VAK4",
+    "KAP2-RIJ13-VAK5",
+    "KAP2-RIJ14-VAK1",
+    "KAP2-RIJ14-VAK2",
+    "KAP2-RIJ14-VAK3",
+    "KAP2-RIJ14-VAK4",
+    "KAP2-RIJ14-VAK5",
+    "KAP2-RIJ15-VAK1",
+    "KAP2-RIJ15-VAK2",
+    "KAP2-RIJ15-VAK3",
+    "KAP2-RIJ15-VAK4",
+    "KAP2-RIJ15-VAK5"
+  ],
+  "gevonden": {
+    "KAP2-RIJ15-VAK2": {
+      "marker_id": 171,
+      "pagina": 1,
+      "type": "aruco"
+    },
+    "KAP2-RIJ15-VAK1": {
+      "marker_id": 170,
+      "pagina": 1,
+      "type": "aruco"
+    },
+    "KAP2-RIJ14-VAK5": {
+      "marker_id": 169,
+      "pagina": 1,
+      "type": "aruco"
+    },
+    "KAP2-RIJ14-VAK4": {
+      "marker_id": 168,
+      "pagina": 1,
+      "type": "aruco"
+    },
+    "KAP2-RIJ14-VAK3": {
+      "marker_id": 167,
+      "pagina": 1,
+      "type": "aruco"
+    },
+    "KAP2-RIJ14-VAK2": {
+      "marker_id": 166,
+      "pagina": 1,
+      "type": "aruco"
+    },
+    "KAP2-RIJ14-VAK1": {
+      "marker_id": 165,
+      "pagina": 1,
+      "type": "aruco"
+    },
+    "KAP2-RIJ13-VAK5": {
+      "marker_id": 164,
+      "pagina": 1,
+      "type": "aruco"
+    },
+    "KAP2-RIJ13-VAK4": {
+      "marker_id": 163,
+      "pagina": 1,
+      "type": "aruco"
+    },
+    "KAP2-RIJ13-VAK3": {
+      "marker_id": 162,
+      "pagina": 1,
+      "type": "aruco"
+    },
+    "KAP2-RIJ13-VAK2": {
+      "marker_id": 161,
+      "pagina": 1,
+      "type": "aruco"
+    },
+    "KAP2-RIJ13-VAK1": {
+      "marker_id": 160,
+      "pagina": 1,
+      "type": "aruco"
+    },
+    "KAP2-RIJ15-VAK5": {
+      "marker_id": 174,
+      "pagina": 2,
+      "type": "aruco"
+    },
+    "KAP2-RIJ15-VAK4": {
+      "marker_id": 173,
+      "pagina": 2,
+      "type": "aruco"
+    },
+    "KAP2-RIJ15-VAK3": {
+      "marker_id": 172,
+      "pagina": 2,
+      "type": "aruco"
+    }
+  }
+}

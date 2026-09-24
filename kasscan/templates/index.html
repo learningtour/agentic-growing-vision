@@ -1,0 +1,26 @@
+{% extends "basis.html" %}
+{% block titel %}Overzicht{% endblock %}
+{% block inhoud %}
+<h1>Overzicht</h1>
+<p class="intro">Laad foto's of video's uit de kas in, laat Jev de planten herkennen en beoordelen, en bouw per plant een dossier op met positie in de kas.</p>
+<section class="tegels">
+  <a class="tegel" href="{{ url_for('kasscan.dossiers_pagina') }}"><strong>{{ tellingen.dossiers }}</strong><span>plantdossiers</span></a>
+  <a class="tegel" href="{{ url_for('kasscan.dossiers_pagina') }}"><strong>{{ tellingen.beelden }}</strong><span>beoordeelde beelden</span></a>
+  <a class="tegel" href="{{ url_for('kasscan.wachtrij_pagina') }}"><strong>{{ tellingen.wachtrij }}</strong><span>in de wachtrij</span></a>
+  <a class="tegel waarschuwing" href="{{ url_for('kasscan.dossiers_pagina', status='menselijke controle nodig') }}"><strong>{{ tellingen.controle }}</strong><span>menselijke controle nodig</span></a>
+</section>
+<h2>Recente dossiers</h2>
+{% if recent %}
+<ul class="lijst">
+  {% for d in recent %}
+  <li><a href="{{ url_for('kasscan.dossier_pagina', plant_id=d.plant_id) }}">{{ d.naam }}</a>
+    <span class="etiket">{{ d.soort or 'soort onbekend' }}</span>
+    {% if d.status %}<span class="etiket status-{{ d.status|replace(' ', '-') }}">{{ d.status }}</span>{% endif %}
+    <span class="grijs">{{ (d.positie or {}).code or 'positie onbekend' }} · bijgewerkt {{ d.bijgewerkt|datum_nl }}</span></li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="grijs">Nog geen dossiers. Begin met <a href="{{ url_for('kasscan.inladen_pagina') }}">beelden inladen</a>.</p>
+{% endif %}
+<p class="grijs klein">AI-model: {{ jev_model }} (vastgepind voor reproduceerbare resultaten).</p>
+{% endblock %}

@@ -1,0 +1,117 @@
+2026-09-24 21:13:21,036 INFO kasscan: KasScan gestart (datamap: /home/user/agentic-growing-vision/gauntlet/resultaten/ronde_1/data, Jev-model: jev-1.13.0)
+2026-09-24 21:13:21,066 INFO kasscan.inladen: Foto in wachtrij: tomaat_gezond_dag1.jpg
+2026-09-24 21:13:21,089 INFO kasscan.inladen: Foto in wachtrij: tomaat_gezond_dag2.jpg
+2026-09-24 21:13:21,101 INFO kasscan.inladen: Foto in wachtrij: tomaat_gezond_dag3.jpg
+2026-09-24 21:13:21,113 INFO kasscan.inladen: Foto in wachtrij: tomaat_gele_vlekken.jpg
+2026-09-24 21:13:21,137 INFO kasscan.inladen: Foto in wachtrij: komkommer_meeldauw.png
+2026-09-24 21:13:21,150 INFO kasscan.inladen: Foto in wachtrij: paprika_bruine_necrose.jpg
+2026-09-24 21:13:21,220 INFO kasscan.inladen: Foto in wachtrij: aubergine_klein.heic
+2026-09-24 21:13:21,234 INFO kasscan.inladen: Foto in wachtrij: gerbera_bloem.jpg
+2026-09-24 21:13:21,249 INFO kasscan.inladen: Foto in wachtrij: plant_met_marker.jpg
+2026-09-24 21:13:21,323 INFO kasscan.inladen: Video kasrondgang.mp4: 4 frames geëxtraheerd (10.0 fps, 1 frame per 1 s)
+2026-09-24 21:13:21,361 INFO kasscan.inladen: Video kasrondgang_kort.mov: 2 frames geëxtraheerd (10.0 fps, 1 frame per 1 s)
+2026-09-24 21:13:26,412 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:26,875 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:27,092 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:27,092 WARNING kasscan.jev: Jev verbindingsfout: Connection error: 403 Forbidden
+2026-09-24 21:13:27,092 WARNING kasscan.analyse: Jev-beoordeling mislukt voor tomaat_gele_vlekken.jpg (verbinding): Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.
+2026-09-24 21:13:27,093 INFO kasscan.analyse: Beeld tomaat_gele_vlekken.jpg geanalyseerd voor Tomaat B: status 'AI-beoordeling mislukt'
+2026-09-24 21:13:27,516 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:27,897 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:28,163 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:28,164 WARNING kasscan.jev: Jev verbindingsfout: Connection error: 403 Forbidden
+2026-09-24 21:13:28,164 WARNING kasscan.analyse: Jev-beoordeling mislukt voor tomaat_gezond_dag2.jpg (verbinding): Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.
+2026-09-24 21:13:28,165 INFO kasscan.analyse: Beeld tomaat_gezond_dag2.jpg geanalyseerd voor Tomaat A: status 'AI-beoordeling mislukt'
+2026-09-24 21:13:28,661 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:29,103 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:29,328 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:29,328 WARNING kasscan.jev: Jev verbindingsfout: Connection error: 403 Forbidden
+2026-09-24 21:13:29,328 WARNING kasscan.analyse: Jev-beoordeling mislukt voor aubergine_klein.heic (verbinding): Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.
+2026-09-24 21:13:29,329 INFO kasscan.analyse: Beeld aubergine_klein.heic geanalyseerd voor Aubergine 1: status 'AI-beoordeling mislukt'
+2026-09-24 21:13:29,853 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:30,280 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:30,516 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:30,517 WARNING kasscan.jev: Jev verbindingsfout: Connection error: 403 Forbidden
+2026-09-24 21:13:30,517 WARNING kasscan.analyse: Jev-beoordeling mislukt voor kasrondgang_kort.mov (frame op 0 s) (verbinding): Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.
+2026-09-24 21:13:30,518 INFO kasscan.analyse: Beeld kasrondgang_kort.mov (frame op 0 s) geanalyseerd voor Kasrondgang kort: status 'AI-beoordeling mislukt'
+2026-09-24 21:13:31,005 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:31,405 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:31,706 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:31,706 WARNING kasscan.jev: Jev verbindingsfout: Connection error: 403 Forbidden
+2026-09-24 21:13:31,706 WARNING kasscan.analyse: Jev-beoordeling mislukt voor tomaat_gezond_dag1.jpg (verbinding): Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.
+2026-09-24 21:13:31,708 INFO kasscan.analyse: Beeld tomaat_gezond_dag1.jpg geanalyseerd voor Tomaat A: status 'AI-beoordeling mislukt'
+2026-09-24 21:13:32,221 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:32,652 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:32,947 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:32,948 WARNING kasscan.jev: Jev verbindingsfout: Connection error: 403 Forbidden
+2026-09-24 21:13:32,948 WARNING kasscan.analyse: Jev-beoordeling mislukt voor komkommer_meeldauw.png (verbinding): Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.
+2026-09-24 21:13:32,949 INFO kasscan.analyse: Beeld komkommer_meeldauw.png geanalyseerd voor Komkommer 1: status 'AI-beoordeling mislukt'
+2026-09-24 21:13:33,419 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:33,881 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:34,127 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:34,128 WARNING kasscan.jev: Jev verbindingsfout: Connection error: 403 Forbidden
+2026-09-24 21:13:34,128 WARNING kasscan.analyse: Jev-beoordeling mislukt voor gerbera_bloem.jpg (verbinding): Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.
+2026-09-24 21:13:34,128 INFO kasscan.analyse: Beeld gerbera_bloem.jpg geanalyseerd voor Gerbera 1: status 'AI-beoordeling mislukt'
+2026-09-24 21:13:34,447 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:34,842 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:35,105 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:35,106 WARNING kasscan.jev: Jev verbindingsfout: Connection error: 403 Forbidden
+2026-09-24 21:13:35,106 WARNING kasscan.analyse: Jev-beoordeling mislukt voor tomaat_gezond_dag3.jpg (verbinding): Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.
+2026-09-24 21:13:35,108 INFO kasscan.analyse: Beeld tomaat_gezond_dag3.jpg geanalyseerd voor Tomaat A: status 'AI-beoordeling mislukt'
+2026-09-24 21:13:35,595 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:36,046 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:36,340 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:36,340 WARNING kasscan.jev: Jev verbindingsfout: Connection error: 403 Forbidden
+2026-09-24 21:13:36,340 WARNING kasscan.analyse: Jev-beoordeling mislukt voor kasrondgang.mp4 (frame op 0 s) (verbinding): Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.
+2026-09-24 21:13:36,341 INFO kasscan.analyse: Beeld kasrondgang.mp4 (frame op 0 s) geanalyseerd voor Kasrondgang: status 'AI-beoordeling mislukt'
+2026-09-24 21:13:36,840 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:37,244 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:37,460 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:37,461 WARNING kasscan.jev: Jev verbindingsfout: Connection error: 403 Forbidden
+2026-09-24 21:13:37,461 WARNING kasscan.analyse: Jev-beoordeling mislukt voor plant_met_marker.jpg (verbinding): Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.
+2026-09-24 21:13:37,461 INFO kasscan.analyse: Beeld plant_met_marker.jpg geanalyseerd voor Plant met marker: status 'AI-beoordeling mislukt'
+2026-09-24 21:13:37,894 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:38,356 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:38,584 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:38,584 WARNING kasscan.jev: Jev verbindingsfout: Connection error: 403 Forbidden
+2026-09-24 21:13:38,584 WARNING kasscan.analyse: Jev-beoordeling mislukt voor paprika_bruine_necrose.jpg (verbinding): Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.
+2026-09-24 21:13:38,585 INFO kasscan.analyse: Beeld paprika_bruine_necrose.jpg geanalyseerd voor Paprika 1: status 'AI-beoordeling mislukt'
+2026-09-24 21:13:39,029 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:39,469 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:39,721 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:39,721 WARNING kasscan.jev: Jev verbindingsfout: Connection error: 403 Forbidden
+2026-09-24 21:13:39,721 WARNING kasscan.analyse: Jev-beoordeling mislukt voor kasrondgang_kort.mov (frame op 1 s) (verbinding): Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.
+2026-09-24 21:13:39,723 INFO kasscan.analyse: Beeld kasrondgang_kort.mov (frame op 1 s) geanalyseerd voor Kasrondgang kort: status 'AI-beoordeling mislukt'
+2026-09-24 21:13:40,168 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:40,631 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:40,870 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:40,870 WARNING kasscan.jev: Jev verbindingsfout: Connection error: 403 Forbidden
+2026-09-24 21:13:40,870 WARNING kasscan.analyse: Jev-beoordeling mislukt voor kasrondgang.mp4 (frame op 1 s) (verbinding): Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.
+2026-09-24 21:13:40,872 INFO kasscan.analyse: Beeld kasrondgang.mp4 (frame op 1 s) geanalyseerd voor Kasrondgang: status 'AI-beoordeling mislukt'
+2026-09-24 21:13:41,180 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:41,627 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:41,827 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:41,828 WARNING kasscan.jev: Jev verbindingsfout: Connection error: 403 Forbidden
+2026-09-24 21:13:41,828 WARNING kasscan.analyse: Jev-beoordeling mislukt voor kasrondgang.mp4 (frame op 2 s) (verbinding): Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.
+2026-09-24 21:13:41,829 INFO kasscan.analyse: Beeld kasrondgang.mp4 (frame op 2 s) geanalyseerd voor Kasrondgang: status 'AI-beoordeling mislukt'
+2026-09-24 21:13:42,317 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:42,705 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:42,802 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:42,802 WARNING kasscan.jev: Jev verbindingsfout: Connection error: 403 Forbidden
+2026-09-24 21:13:42,802 WARNING kasscan.analyse: Jev-beoordeling mislukt voor kasrondgang.mp4 (frame op 3 s) (verbinding): Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.
+2026-09-24 21:13:42,804 INFO kasscan.analyse: Beeld kasrondgang.mp4 (frame op 3 s) geanalyseerd voor Kasrondgang: status 'AI-beoordeling mislukt'
+2026-09-24 21:13:50,219 INFO kasscan: Marker-PDF gegenereerd: markers_kap2_rij13-15.pdf (15 markers)
+2026-09-24 21:13:50,838 INFO kasscan.inladen: Foto in wachtrij: zonder_exif.jpg
+2026-09-24 21:13:51,224 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:51,663 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:51,914 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:51,914 WARNING kasscan.jev: Jev verbindingsfout: Connection error: 403 Forbidden
+2026-09-24 21:13:51,915 WARNING kasscan.analyse: Jev-beoordeling mislukt voor zonder_exif.jpg (verbinding): Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.
+2026-09-24 21:13:51,916 INFO kasscan.analyse: Beeld zonder_exif.jpg geanalyseerd voor Zonder EXIF: status 'AI-beoordeling mislukt'
+2026-09-24 21:13:51,934 INFO kasscan.inladen: Foto in wachtrij: gerbera_bloem.jpg
+2026-09-24 21:13:52,107 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ReadTimeout
+2026-09-24 21:13:52,563 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:52,564 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ReadTimeout
+2026-09-24 21:13:52,564 WARNING kasscan.jev: Jev time-out (model jev-1.13.0): Request timed out (timeout=20.0).
+2026-09-24 21:13:52,564 WARNING kasscan.analyse: Jev-beoordeling mislukt voor gerbera_bloem.jpg (timeout): De AI-beoordeling duurde te lang en is afgebroken (time-out). Het beeld is bewaard; probeer het later opnieuw.
+2026-09-24 21:13:52,565 INFO kasscan.analyse: Beeld gerbera_bloem.jpg geanalyseerd voor Gerbera time-out: status 'AI-beoordeling mislukt'

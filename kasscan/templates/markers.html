@@ -1,0 +1,16 @@
+{% extends "basis.html" %}
+{% block titel %}Markers{% endblock %}
+{% block inhoud %}
+<h1>Positiemarkers genereren</h1>
+<p class="intro">Print de markers en hang ze aan het begin van elk vak. Onder elke marker staat de leesbare codering (bijvoorbeeld KAP2-RIJ14-VAK3). Een foto met de marker in beeld krijgt automatisch de juiste positie.</p>
+<form method="post" action="{{ url_for('kasscan.markers_pdf') }}" class="formulier">
+  <label>Kap <input type="number" name="kap" min="1" max="{{ kas.aantal_kappen }}" value="1" required></label>
+  <label>Van rij <input type="number" name="rij_van" min="1" max="{{ kas.rijen_per_kap }}" value="1" required></label>
+  <label>Tot en met rij <input type="number" name="rij_tot" min="1" max="{{ kas.rijen_per_kap }}" value="2" required></label>
+  <fieldset><legend>Vakken</legend>
+    {% for v in range(1, kas.vakken_per_rij + 1) %}<label class="inline"><input type="checkbox" name="vak" value="{{ v }}" checked> vak {{ v }}</label>{% endfor %}
+  </fieldset>
+  <button type="submit" class="knop">PDF downloaden</button>
+</form>
+<p class="grijs klein">Kas: {{ kas.aantal_kappen }} kappen, {{ kas.rijen_per_kap }} rijen per kap, {{ kas.vakken_per_rij }} vakken per rij. Markers: ArUco 5×5 (1000 unieke codes).</p>
+{% endblock %}

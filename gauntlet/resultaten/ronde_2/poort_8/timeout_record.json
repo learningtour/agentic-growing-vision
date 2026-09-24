@@ -1,0 +1,262 @@
+{
+  "beeld_id": "e1b98760ac",
+  "bestandsnaam": "gerbera_bloem.jpg",
+  "bron": "foto",
+  "video_tijd_s": null,
+  "datum_analyse": "2026-09-24T21:15:44",
+  "datum_opname": "2026-09-14T10:10:00",
+  "status": "AI-beoordeling mislukt",
+  "meldingen": [
+    "Geen positiemarker herkend in het beeld. Positie grof bepaald uit EXIF-GPS (nauwkeurigheid enkele meters).",
+    "De AI-beoordeling duurde te lang en is afgebroken (time-out). Het beeld is bewaard; probeer het later opnieuw."
+  ],
+  "mediapad": "gerbera-time-out-c319d1/e1b98760ac.jpg",
+  "exif": {
+    "datum_opname": "2026-09-14T10:10:00",
+    "camera": "KasScan Testcamera",
+    "gps": {
+      "lat": 52.000407,
+      "lon": 4.500151
+    },
+    "exif_aanwezig": true
+  },
+  "positie": {
+    "code": "KAP2-RIJ2-VAK5",
+    "kap": 2,
+    "rij": 2,
+    "vak": 5,
+    "bron": "gps",
+    "gps": {
+      "lat": 52.000407,
+      "lon": 4.500151
+    },
+    "markers": [],
+    "melding": "Geen positiemarker herkend in het beeld. Positie grof bepaald uit EXIF-GPS (nauwkeurigheid enkele meters).",
+    "gps_plattegrond": {
+      "x_m": 10.3,
+      "y_m": 45.0,
+      "binnen_plattegrond": true,
+      "kap": 2,
+      "rij": 2,
+      "vak": 5,
+      "code": "KAP2-RIJ2-VAK5"
+    }
+  },
+  "state": {
+    "beeld": {
+      "breedte_px": 640,
+      "hoogte_px": 480,
+      "gem_helderheid": 215.2
+    },
+    "plant": {
+      "bedekking": 0.0623,
+      "bbox": {
+        "x": 0.312,
+        "y": 0.308,
+        "breedte": 0.348,
+        "hoogte": 0.49
+      },
+      "gem_tint": 58.2,
+      "gem_verzadiging": 177.1,
+      "gem_helderheid": 147.8,
+      "donkergroen_aandeel": 0.018
+    },
+    "kleuren_totaal": {
+      "groen": 0.0614,
+      "geel": 0.0001,
+      "oranje": 0.0,
+      "rood": 0.0219,
+      "roze": 0.0134,
+      "paars": 0.0,
+      "bruin": 0.0019,
+      "wit_grijs": 0.8992,
+      "donker": 0.0
+    },
+    "kleuren_in_plant": {
+      "groen": 0.7931,
+      "geel": 0.0009,
+      "bruin": 0.011,
+      "wit_grijs": 0.0254
+    },
+    "zones": [
+      {
+        "zone": "rij1_kolom1",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 1.0,
+        "gem_tint": 42.5,
+        "gem_verzadiging": 7.0,
+        "gem_helderheid": 231.3
+      },
+      {
+        "zone": "rij1_kolom2",
+        "groen": 0.0041,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 0.993,
+        "gem_tint": 44.3,
+        "gem_verzadiging": 8.0,
+        "gem_helderheid": 231.0
+      },
+      {
+        "zone": "rij1_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 1.0,
+        "gem_tint": 42.7,
+        "gem_verzadiging": 7.0,
+        "gem_helderheid": 231.3
+      },
+      {
+        "zone": "rij2_kolom1",
+        "groen": 0.0068,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 0.9929,
+        "gem_tint": 44.1,
+        "gem_verzadiging": 8.2,
+        "gem_helderheid": 219.2
+      },
+      {
+        "zone": "rij2_kolom2",
+        "groen": 0.4224,
+        "geel": 0.0008,
+        "bruin": 0.0171,
+        "wit_grijs": 0.2293,
+        "gem_tint": 90.0,
+        "gem_verzadiging": 140.1,
+        "gem_helderheid": 187.6
+      },
+      {
+        "zone": "rij2_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 1.0,
+        "gem_tint": 42.7,
+        "gem_verzadiging": 7.0,
+        "gem_helderheid": 219.6
+      },
+      {
+        "zone": "rij3_kolom1",
+        "groen": 0.0002,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 0.9997,
+        "gem_tint": 41.7,
+        "gem_verzadiging": 7.1,
+        "gem_helderheid": 207.8
+      },
+      {
+        "zone": "rij3_kolom2",
+        "groen": 0.12,
+        "geel": 0.0001,
+        "bruin": 0.0002,
+        "wit_grijs": 0.8763,
+        "gem_tint": 46.5,
+        "gem_verzadiging": 27.7,
+        "gem_helderheid": 201.1
+      },
+      {
+        "zone": "rij3_kolom3",
+        "groen": 0.0,
+        "geel": 0.0,
+        "bruin": 0.0,
+        "wit_grijs": 1.0,
+        "gem_tint": 42.7,
+        "gem_verzadiging": 7.1,
+        "gem_helderheid": 207.8
+      }
+    ],
+    "vlekken": {
+      "geel": {
+        "aantal": 0,
+        "aandeel_van_blad": 0.0,
+        "gem_rondheid": 0.0,
+        "grootste_aandeel_van_blad": 0.0
+      },
+      "bruin": {
+        "aantal": 1,
+        "aandeel_van_blad": 0.0082,
+        "gem_rondheid": 0.883,
+        "grootste_aandeel_van_blad": 0.0082
+      },
+      "wit_grijs": {
+        "aantal": 1,
+        "aandeel_van_blad": 0.0074,
+        "gem_rondheid": 0.445,
+        "grootste_aandeel_van_blad": 0.0074
+      }
+    },
+    "vruchten_bloemen": {
+      "rood": {
+        "aantal": 3,
+        "opp_aandeel": 0.0213,
+        "gem_rondheid": 0.084,
+        "gem_langwerpigheid": 1.01,
+        "grootste_aandeel": 0.0072
+      },
+      "oranje": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "paars": {
+        "aantal": 0,
+        "opp_aandeel": 0.0,
+        "gem_rondheid": 0.0,
+        "gem_langwerpigheid": 0.0,
+        "grootste_aandeel": 0.0
+      },
+      "roze": {
+        "aantal": 4,
+        "opp_aandeel": 0.0053,
+        "gem_rondheid": 0.032,
+        "gem_langwerpigheid": 1.31,
+        "grootste_aandeel": 0.0016
+      }
+    },
+    "langwerpige_donkergroene_structuren": {
+      "aantal": 0
+    },
+    "bladvorm": {
+      "aantal_bladsegmenten": 1,
+      "gem_soliditeit": 0.499,
+      "gem_extent": 0.354,
+      "gem_aspect": 1.04,
+      "gem_kartelindex": 1.994
+    },
+    "textuur": {
+      "laplace_variantie": 767.9,
+      "lokale_spreiding": 12.01,
+      "randdichtheid": 0.1039
+    },
+    "samenvatting": "Groene plantbedekking 6% van het beeld. 1 bruine vlek(ken), 0.8% van het blad. 1 witte/grijze vlek(ken), 0.7% van het blad. 3 rood object(en), rondheid 0.08, 2.1% van het beeld. 4 roze object(en), rondheid 0.03, 0.5% van het beeld.",
+    "groei_tov_eerder": {
+      "eerder_beeld_beschikbaar": false
+    },
+    "context": {
+      "datum_opname": "2026-09-14T10:10:00",
+      "bron": "foto",
+      "positie": {
+        "code": "KAP2-RIJ2-VAK5",
+        "bron": "gps"
+      },
+      "gewashistorie": [],
+      "aantal_eerdere_beelden": 0
+    }
+  },
+  "jev": {
+    "fout": "De AI-beoordeling duurde te lang en is afgebroken (time-out). Het beeld is bewaard; probeer het later opnieuw.",
+    "soort": "timeout",
+    "oorzaak": "Request timed out (timeout=20.0).",
+    "model": "jev-1.13.0"
+  },
+  "advies": null,
+  "plant_id": "gerbera-time-out-c319d1",
+  "plant_naam": "Gerbera time-out"
+}

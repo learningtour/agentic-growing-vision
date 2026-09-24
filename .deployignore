@@ -1,0 +1,12 @@
+# Bestanden en mappen die NOOIT in een deploy of upload mogen (zie maak_deploypakket.py)
+.env
+.env.*
+.git/
+.gitignore
+.deployignore
+.*
+data/
+gauntlet/resultaten/
+__pycache__/
+*.pyc
+.venv/

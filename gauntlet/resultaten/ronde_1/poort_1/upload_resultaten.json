@@ -1,0 +1,78 @@
+{
+  "tomaat_gezond_dag1.jpg": {
+    "status": 200,
+    "items_toegevoegd": 1
+  },
+  "tomaat_gezond_dag2.jpg": {
+    "status": 200,
+    "items_toegevoegd": 1
+  },
+  "tomaat_gezond_dag3.jpg": {
+    "status": 200,
+    "items_toegevoegd": 1
+  },
+  "tomaat_gele_vlekken.jpg": {
+    "status": 200,
+    "items_toegevoegd": 1
+  },
+  "komkommer_meeldauw.png": {
+    "status": 200,
+    "items_toegevoegd": 1
+  },
+  "paprika_bruine_necrose.jpg": {
+    "status": 200,
+    "items_toegevoegd": 1
+  },
+  "aubergine_klein.heic": {
+    "status": 200,
+    "items_toegevoegd": 1
+  },
+  "gerbera_bloem.jpg": {
+    "status": 200,
+    "items_toegevoegd": 1
+  },
+  "plant_met_marker.jpg": {
+    "status": 200,
+    "items_toegevoegd": 1
+  },
+  "kasrondgang.mp4": {
+    "status": 200,
+    "frames": [
+      [
+        "kasrondgang.mp4 (frame op 0 s)",
+        0.0,
+        "/home/user/agentic-growing-vision/gauntlet/resultaten/ronde_1/data/wachtrij/frames/1d26ec61_kasrondgang_t0000s.jpg"
+      ],
+      [
+        "kasrondgang.mp4 (frame op 1 s)",
+        1.0,
+        "/home/user/agentic-growing-vision/gauntlet/resultaten/ronde_1/data/wachtrij/frames/1d26ec61_kasrondgang_t0001s.jpg"
+      ],
+      [
+        "kasrondgang.mp4 (frame op 2 s)",
+        2.0,
+        "/home/user/agentic-growing-vision/gauntlet/resultaten/ronde_1/data/wachtrij/frames/1d26ec61_kasrondgang_t0002s.jpg"
+      ],
+      [
+        "kasrondgang.mp4 (frame op 3 s)",
+        3.0,
+        "/home/user/agentic-growing-vision/gauntlet/resultaten/ronde_1/data/wachtrij/frames/1d26ec61_kasrondgang_t0003s.jpg"
+      ]
+    ]
+  },
+  "kasrondgang_kort.mov": {
+    "status": 200,
+    "frames": [
+      [
+        "kasrondgang_kort.mov (frame op 0 s)",
+        0.0,
+        "/home/user/agentic-growing-vision/gauntlet/resultaten/ronde_1/data/wachtrij/frames/47e2a236_kasrondgang_kort_t0000s.jpg"
+      ],
+      [
+        "kasrondgang_kort.mov (frame op 1 s)",
+        1.0,
+        "/home/user/agentic-growing-vision/gauntlet/resultaten/ronde_1/data/wachtrij/frames/47e2a236_kasrondgang_kort_t0001s.jpg"
+      ]
+    ]
+  }
+}

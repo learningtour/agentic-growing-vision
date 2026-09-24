@@ -1,0 +1,13 @@
+# Geheimen en lokale configuratie
+.env
+.env.*
+!.env.example
+# Runtime-gegevens (dossiers, media, wachtrij, logs)
+data/
+# Gauntlet: de runtime-datamappen per ronde niet meenemen (wel JSON/HTML/PNG/PDF-bewijs)
+gauntlet/resultaten/*/data/
+gauntlet/resultaten/*/data_eindcontrole/
+# Python
+__pycache__/
+*.pyc
+.venv/

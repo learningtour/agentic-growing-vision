@@ -1,0 +1,70 @@
+{% extends "basis.html" %}
+{% from "_plattegrond.html" import plattegrond %}
+{% block titel %}Dossier {{ dossier.naam }}{% endblock %}
+{% block inhoud %}
+<h1>Dossier: {{ dossier.naam }}</h1>
+<section class="kaart samenvatting">
+  <dl>
+    <dt>Soort</dt><dd data-veld="soort">{{ dossier.soort or 'onbekend' }}{% if dossier.soort_betrouwbaarheid is not none %} <span class="grijs">(betrouwbaarheid {{ dossier.soort_betrouwbaarheid|procent }})</span>{% endif %}</dd>
+    <dt>Gezondheid</dt><dd>{{ dossier.gezondheid or 'nog niet beoordeeld' }}</dd>
+    <dt>Status</dt><dd>{% if dossier.status %}<span class="etiket status-{{ dossier.status|replace(' ', '-') }}">{{ dossier.status }}</span>{% else %}–{% endif %}</dd>
+    <dt>Positie</dt><dd data-veld="positie">{{ (dossier.positie or {}).code or 'onbekend' }}{% if dossier.positie and dossier.positie.bron %} <span class="grijs">(bron: {{ dossier.positie.bron }})</span>{% endif %}</dd>
+    <dt>Beelden</dt><dd>{{ dossier.tijdlijn|length }}</dd>
+    <dt>Aangemaakt</dt><dd>{{ dossier.aangemaakt|datum_nl }}</dd>
+  </dl>
+  {% if dossier.positie and dossier.positie.code %}
+  <div class="plattegrond-klein">{{ plattegrond(kas, alle_posities, dossier.plant_id) }}</div>
+  {% endif %}
+</section>
+
+<h2>Tijdlijn</h2>
+{% for r in dossier.tijdlijn %}
+<article class="kaart beeld" data-beeld-id="{{ r.beeld_id }}" data-status="{{ r.status }}">
+  <header class="beeldkop">
+    <strong>{{ r.datum_opname|datum_nl }}</strong>
+    <span class="grijs">{{ r.bestandsnaam }} · {% if r.bron == 'videoframe' %}videoframe{% else %}foto{% endif %} · geanalyseerd {{ r.datum_analyse|datum_nl }}</span>
+    <span class="etiket status-{{ (r.status or 'onbekend')|replace(' ', '-') }}">{{ r.status }}</span>
+  </header>
+  <div class="beeldrij">
+    {% if r.mediapad %}<img class="beeldfoto" src="{{ url_for('kasscan.media', plant_id=r.mediapad.split('/')[0], bestand=r.mediapad.split('/')[1]) }}" alt="{{ r.bestandsnaam }}">{% endif %}
+    <div class="beelddetails">
+      {% set overige = r.meldingen|reject("equalto", (r.jev or {}).get("fout"))|list %}
+      {% if overige %}<ul class="meldingen klein">{% for m in overige %}<li class="melding info">{{ m }}</li>{% endfor %}</ul>{% endif %}
+      {% if r.positie %}
+      <p><strong>Positie:</strong> {{ r.positie.code or 'onbekend' }} <span class="grijs">(bron: {{ r.positie.bron }}{% if r.positie.gps %}, GPS {{ r.positie.gps.lat }}, {{ r.positie.gps.lon }}{% endif %})</span></p>
+      {% endif %}
+      {% if r.jev and r.jev.antwoorden %}
+      <table class="tabel uitkomsten">
+        <thead><tr><th>Vraag</th><th>Uitkomst</th><th>Betrouwbaarheid</th><th>Label</th></tr></thead>
+        <tbody>
+        {% for naam, a in r.jev.antwoorden.items() %}
+        <tr data-vraag="{{ naam }}">
+          <td>{{ {'soort':'Soort','ziekte_aanwezig':'Ziekte aanwezig','ziektecategorie':'Ziektecategorie','ernst':'Ernst','groeiachterstand':'Groeiachterstand','gezondheid':'Gezondheid'}.get(naam, naam) }}</td>
+          <td>{% if a.type == 'noul' %}{{ 'ja' if a.waarde else 'nee' }} <span class="grijs">(kans {{ a.kans_ja|procent }})</span>{% else %}{{ a.waarde }}{% if a.type == 'score' %} <span class="grijs">(score {{ a.score }})</span>{% endif %}{% endif %}</td>
+          <td><span class="balk"><span class="balkvulling" style="width: {{ (a.betrouwbaarheid * 100)|round }}%"></span></span> {{ a.betrouwbaarheid|procent }}</td>
+          <td><span class="etiket status-{{ a.label|replace(' ', '-') }}">{{ a.label }}</span></td>
+        </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      <p class="grijs klein">Model {{ r.jev.model }} · drempels: hoog ≥ {{ r.jev.drempels.hoog|procent }}, laag < {{ r.jev.drempels.laag|procent }}{% if r.jev.request_id %} · aanvraag {{ r.jev.request_id }}{% endif %}</p>
+      {% elif r.jev and r.jev.fout %}
+      <p class="melding fout">{{ r.jev.fout }}</p>
+      {% endif %}
+      {% if r.advies %}
+      <div class="advies">
+        <h3>Advies: {{ r.advies.kop }}</h3>
+        <ol>{% for actie in r.advies.acties %}<li>{{ actie }}</li>{% endfor %}</ol>
+        <p>{{ r.advies.toelichting }}</p>
+      </div>
+      {% endif %}
+      {% if r.state %}
+      <details><summary>Meetwaarden (feature-state naar Jev)</summary><pre class="state">{{ r.state|json_mooi }}</pre></details>
+      {% endif %}
+    </div>
+  </div>
+</article>
+{% else %}
+<p class="grijs">Nog geen beelden in dit dossier.</p>
+{% endfor %}
+{% endblock %}

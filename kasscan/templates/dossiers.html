@@ -1,0 +1,41 @@
+{% extends "basis.html" %}
+{% block titel %}Dossiers{% endblock %}
+{% block inhoud %}
+<h1>Plantdossiers</h1>
+<form method="get" class="filters">
+  <label>Soort
+    <select name="soort"><option value="">alle</option>
+      {% for s in filters.soorten %}<option value="{{ s }}" {% if gekozen.soort == s %}selected{% endif %}>{{ s }}</option>{% endfor %}
+    </select></label>
+  <label>Status
+    <select name="status"><option value="">alle</option>
+      {% for s in filters.statussen %}<option value="{{ s }}" {% if gekozen.status == s %}selected{% endif %}>{{ s }}</option>{% endfor %}
+    </select></label>
+  <label>Locatie (kap, rij of vak)
+    <input type="text" name="locatie" list="locaties" value="{{ gekozen.locatie }}" placeholder="bijv. KAP2 of KAP2-RIJ14">
+    <datalist id="locaties">{% for k in filters.kappen %}<option value="{{ k }}">{% endfor %}{% for l in filters.locaties %}<option value="{{ l }}">{% endfor %}</datalist>
+  </label>
+  <button type="submit" class="knop">Filteren</button>
+  <a class="knop grijs-knop" href="{{ url_for('kasscan.dossiers_pagina') }}">Wissen</a>
+</form>
+<p class="grijs">{{ dossiers|length }} van {{ totaal }} dossiers.</p>
+<table class="tabel" id="dossiertabel">
+  <thead><tr><th>Plant</th><th>Soort</th><th>Betrouwbaarheid</th><th>Gezondheid</th><th>Status</th><th>Positie</th><th>Beelden</th><th>Bijgewerkt</th></tr></thead>
+  <tbody>
+  {% for d in dossiers %}
+  <tr data-plant-id="{{ d.plant_id }}" data-soort="{{ d.soort or '' }}" data-status="{{ d.status or '' }}" data-positie="{{ (d.positie or {}).code or '' }}">
+    <td><a href="{{ url_for('kasscan.dossier_pagina', plant_id=d.plant_id) }}">{{ d.naam }}</a></td>
+    <td>{{ d.soort or 'onbekend' }}</td>
+    <td>{% if d.soort_betrouwbaarheid is not none %}{{ d.soort_betrouwbaarheid|procent }}{% else %}–{% endif %}</td>
+    <td>{{ d.gezondheid or '–' }}</td>
+    <td>{% if d.status %}<span class="etiket status-{{ d.status|replace(' ', '-') }}">{{ d.status }}</span>{% else %}–{% endif %}</td>
+    <td>{{ (d.positie or {}).code or 'onbekend' }}</td>
+    <td>{{ d.tijdlijn|length }}</td>
+    <td>{{ d.bijgewerkt|datum_nl }}</td>
+  </tr>
+  {% else %}
+  <tr><td colspan="8" class="grijs">Geen dossiers gevonden met deze filters.</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

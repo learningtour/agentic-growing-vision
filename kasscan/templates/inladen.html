@@ -1,0 +1,18 @@
+{% extends "basis.html" %}
+{% block titel %}Beelden inladen{% endblock %}
+{% block inhoud %}
+<h1>Beelden inladen</h1>
+<form method="post" enctype="multipart/form-data" class="formulier">
+  <label>Foto's of video's
+    <input type="file" name="bestanden" multiple required accept="{{ (foto_ext + video_ext)|join(',') }}">
+  </label>
+  <p class="grijs klein">Foto's: {{ foto_ext|join(', ') }} · Video's: {{ video_ext|join(', ') }} (er wordt 1 frame per seconde geëxtraheerd).</p>
+  <label>Plantnaam of dossier (optioneel; alle bestanden in deze batch komen in hetzelfde dossier)
+    <input type="text" name="plant_naam" placeholder="bijv. Tomaat rij 14 plant 3">
+  </label>
+  <label>Positie handmatig (optioneel, bijv. KAP2-RIJ14-VAK3; een herkende marker of EXIF-GPS wordt anders gebruikt)
+    <input type="text" name="positie" placeholder="KAP2-RIJ14-VAK3">
+  </label>
+  <button type="submit" class="knop">Toevoegen aan wachtrij</button>
+</form>
+{% endblock %}

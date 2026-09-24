@@ -1,0 +1,22 @@
+2026-09-24 21:13:54,145 INFO kasscan: KasScan gestart (datamap: /home/user/agentic-growing-vision/gauntlet/resultaten/ronde_1/data_eindcontrole, Jev-model: jev-1.13.0)
+2026-09-24 21:13:54,153 INFO kasscan.inladen: Foto in wachtrij: tomaat_gezond_dag1.jpg
+2026-09-24 21:13:54,199 INFO kasscan.inladen: Video kasrondgang_kort.mov: 2 frames geëxtraheerd (10.0 fps, 1 frame per 1 s)
+2026-09-24 21:13:54,736 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:55,162 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:55,414 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:55,415 WARNING kasscan.jev: Jev verbindingsfout: Connection error: 403 Forbidden
+2026-09-24 21:13:55,415 WARNING kasscan.analyse: Jev-beoordeling mislukt voor kasrondgang_kort.mov (frame op 0 s) (verbinding): Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.
+2026-09-24 21:13:55,416 INFO kasscan.analyse: Beeld kasrondgang_kort.mov (frame op 0 s) geanalyseerd voor Eindcontrole: status 'AI-beoordeling mislukt'
+2026-09-24 21:13:55,921 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:56,388 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:56,652 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:56,653 WARNING kasscan.jev: Jev verbindingsfout: Connection error: 403 Forbidden
+2026-09-24 21:13:56,653 WARNING kasscan.analyse: Jev-beoordeling mislukt voor tomaat_gezond_dag1.jpg (verbinding): Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.
+2026-09-24 21:13:56,656 INFO kasscan.analyse: Beeld tomaat_gezond_dag1.jpg geanalyseerd voor Eindcontrole: status 'AI-beoordeling mislukt'
+2026-09-24 21:13:57,135 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:57,546 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone retry 1
+2026-09-24 21:13:57,847 INFO typesafe_sdk: POST https://api.typesafe.ai/v1/systemone <- ProxyError
+2026-09-24 21:13:57,847 WARNING kasscan.jev: Jev verbindingsfout: Connection error: 403 Forbidden
+2026-09-24 21:13:57,847 WARNING kasscan.analyse: Jev-beoordeling mislukt voor kasrondgang_kort.mov (frame op 1 s) (verbinding): Er kon geen verbinding worden gemaakt met de Jev-dienst (api.typesafe.ai). Controleer de netwerkverbinding.
+2026-09-24 21:13:57,849 INFO kasscan.analyse: Beeld kasrondgang_kort.mov (frame op 1 s) geanalyseerd voor Eindcontrole: status 'AI-beoordeling mislukt'
+2026-09-24 21:13:57,969 INFO kasscan: Marker-PDF gegenereerd: markers_kap1_rij1-2.pdf (10 markers)

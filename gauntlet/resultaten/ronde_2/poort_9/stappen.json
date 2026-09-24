@@ -1,0 +1,13 @@
+{
+  "upload_foto": 200,
+  "upload_video": 200,
+  "analyseer": 200,
+  "/": 200,
+  "/inladen": 200,
+  "/wachtrij": 200,
+  "/dossiers": 200,
+  "/dossiers?soort=tomaat&status=gelogd&locatie=KAP1": 200,
+  "/plattegrond": 200,
+  "/markers": 200,
+  "/dossier/eindcontrole-d16630": 200
+}

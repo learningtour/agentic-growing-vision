@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dossiers · KasScan</title>
+  <link rel="stylesheet" href="/static/stijl.css">
+</head>
+<body>
+<header class="kop">
+  <a class="logo" href="/">🌱 KasScan</a>
+  <nav>
+    <a href="/inladen">Inladen</a>
+    <a href="/wachtrij">Wachtrij</a>
+    <a href="/dossiers">Dossiers</a>
+    <a href="/plattegrond">Plattegrond</a>
+    <a href="/markers">Markers</a>
+  </nav>
+</header>
+<main class="inhoud">
+  
+    
+  
+  
+<h1>Plantdossiers</h1>
+<form method="get" class="filters">
+  <label>Soort
+    <select name="soort"><option value="">alle</option>
+      
+    </select></label>
+  <label>Status
+    <select name="status"><option value="">alle</option>
+      <option value="AI-beoordeling mislukt" >AI-beoordeling mislukt</option>
+    </select></label>
+  <label>Locatie (kap, rij of vak)
+    <input type="text" name="locatie" list="locaties" value="KAP2" placeholder="bijv. KAP2 of KAP2-RIJ14">
+    <datalist id="locaties"><option value="KAP1"><option value="KAP2"><option value="KAP3"><option value="KAP1-RIJ3-VAK2"><option value="KAP1-RIJ5-VAK1"><option value="KAP2-RIJ14-VAK3"><option value="KAP2-RIJ2-VAK5"><option value="KAP3-RIJ8-VAK4"></datalist>
+  </label>
+  <button type="submit" class="knop">Filteren</button>
+  <a class="knop grijs-knop" href="/dossiers">Wissen</a>
+</form>
+<p class="grijs">2 van 9 dossiers.</p>
+<table class="tabel" id="dossiertabel">
+  <thead><tr><th>Plant</th><th>Soort</th><th>Betrouwbaarheid</th><th>Gezondheid</th><th>Status</th><th>Positie</th><th>Beelden</th><th>Bijgewerkt</th></tr></thead>
+  <tbody>
+  
+  <tr data-plant-id="plant-met-marker-bc333f" data-soort="" data-status="AI-beoordeling mislukt" data-positie="KAP2-RIJ14-VAK3">
+    <td><a href="/dossier/plant-met-marker-bc333f">Plant met marker</a></td>
+    <td>onbekend</td>
+    <td>–</td>
+    <td>–</td>
+    <td><span class="etiket status-AI-beoordeling-mislukt">AI-beoordeling mislukt</span></td>
+    <td>KAP2-RIJ14-VAK3</td>
+    <td>1</td>
+    <td>24-09-2026 21:15</td>
+  </tr>
+  
+  <tr data-plant-id="gerbera-1-f75860" data-soort="" data-status="AI-beoordeling mislukt" data-positie="KAP2-RIJ2-VAK5">
+    <td><a href="/dossier/gerbera-1-f75860">Gerbera 1</a></td>
+    <td>onbekend</td>
+    <td>–</td>
+    <td>–</td>
+    <td><span class="etiket status-AI-beoordeling-mislukt">AI-beoordeling mislukt</span></td>
+    <td>KAP2-RIJ2-VAK5</td>
+    <td>1</td>
+    <td>24-09-2026 21:15</td>
+  </tr>
+  
+  </tbody>
+</table>
+
+</main>
+<footer class="voet">KasScan · beeldanalyse voor de glastuinbouw · AI-beslissingen via Jev (TypeSafe AI)</footer>
+</body>
+</html>
