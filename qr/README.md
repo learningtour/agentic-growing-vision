@@ -19,7 +19,7 @@ Let op: de huidige app op app.agenticlearning.eu geeft op elk onbekend pad een e
 
 ## Herkenning van het toestel
 
-Bij de eerste notitie krijgt het toestel een willekeurig toestel-ID. Dat ID wordt samen met de naam in `localStorage` bewaard (`kasscan.toestel`). Bij een volgend bezoek begroet de app de gebruiker met naam. Er is geen account en geen vingerafdruk van het toestel. De herkenning geldt per browser op één toestel: wist iemand de browsergegevens of gebruikt hij een andere browser, dan vraagt de app opnieuw om een naam.
+Bij de eerste notitie krijgt het toestel een willekeurig toestel-ID. Dat ID wordt samen met de naam in `localStorage` bewaard (`kasscan.toestel`). Bij een volgend bezoek begroet de app de gebruiker met naam. Er is geen account en geen vingerafdruk van het toestel. De herkenning geldt per browser op één toestel: na het wissen van de browsergegevens of in een andere browser vraagt de app opnieuw om een naam.
 
 Notities blijven in deze mockup op het toestel (`kasscan.notities`). In KasScan zouden ze naar de wachtrij en het plantdossier gaan.
 
