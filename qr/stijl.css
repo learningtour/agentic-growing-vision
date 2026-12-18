@@ -43,7 +43,13 @@ label{display:grid;gap:6px;font-weight:600}
 input[type=text],input[type=url],textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--kaart);border:1.5px solid var(--rand);border-radius:12px;padding:12px 14px;min-height:48px}
 textarea{resize:vertical;line-height:1.45}
 .tweeluik{display:grid;gap:18px}
-@media(min-width:560px){.tweeluik{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}}
+@media(min-width:560px){.tweeluik:not(.enkel){grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}}
+.asset{display:grid;gap:2px;border-left:6px solid var(--groen);border-radius:14px;padding:12px 16px;background:var(--vlak)}
+.asset span{font-size:14px;font-weight:600;color:var(--groen)}
+.asset strong{font-size:20px;line-height:1.2;overflow-wrap:anywhere}
+.qrkaart .asset{border:0;padding:0;background:none;text-align:center}
+.qrkaart .asset span{font-size:16px;color:#2f7d32}
+.qrkaart .asset strong{font-size:24px}
 
 .wie{background:var(--vlak);border-radius:14px;padding:14px 16px;display:grid;gap:8px}
 .wie .welkom{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -110,11 +116,24 @@ textarea{resize:vertical;line-height:1.45}
 .qrcode{width:100%;aspect-ratio:1}
 .qrcode svg{display:block;width:100%;height:100%}
 .qrurl{font-weight:600;font-size:16px;text-align:center;overflow-wrap:anywhere;color:#14532d}
+.qrkaart .keyuitleg{margin:0;font-size:15px;text-align:center;color:#4d6356}
+.qrknoppen{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
 .doelkeuze{max-width:1180px;margin:32px auto 0;display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-weight:600}
 .segment{display:flex;gap:4px;background:rgba(255,255,255,.12);padding:4px;border-radius:999px}
 .segment button{font:inherit;font-weight:600;font-size:15px;color:#fff;background:transparent;border:0;border-radius:999px;padding:8px 16px;min-height:40px;cursor:pointer}
 .segment button[aria-pressed=true]{background:#fff;color:var(--blad)}
+@media(max-width:480px){.segment button{padding:8px 11px}}
 .doelkeuze input{flex:1 1 280px;max-width:520px;color:#10231a;background:#fff;border-color:#fff}
+.assetbeheer{max-width:1180px;margin:20px auto 0;display:grid;gap:14px;justify-items:start}
+.assetlijst{display:flex;flex-wrap:wrap;gap:8px;max-height:240px;overflow:auto}
+.assetlijst:empty{display:none}
+.assetlijst button{font:inherit;font-size:15px;text-align:left;color:#fff;background:rgba(255,255,255,.12);border:0;border-radius:12px;padding:8px 14px;min-height:44px;cursor:pointer;overflow-wrap:anywhere}
+.assetlijst button[aria-pressed=true]{background:#fff;color:var(--blad)}
+.assetweg{font:inherit;font-size:15px;color:#fff;background:none;border:0;padding:6px 0;min-height:32px;cursor:pointer;text-decoration:underline}
+.assetform{width:100%;gap:14px;align-items:end}
+.assetform input[type=text]{color:#10231a;background:#fff;border-color:#fff}
+.assetfout{margin:0;font-weight:600;background:#fff;color:#b8281c;border-radius:12px;padding:10px 14px}
+@media(min-width:700px){.assetform{grid-template-columns:200px minmax(0,1fr) auto}.assetfout{grid-column:1/-1}}
 
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:10;background:#10231a;color:#fff;padding:10px 12px 10px 18px;border-radius:999px;display:flex;align-items:center;gap:12px;box-shadow:0 6px 24px rgba(0,0,0,.25);max-width:calc(100vw - 32px)}
 .toast button{font:inherit;font-weight:800;background:#fff;color:#10231a;border:0;border-radius:999px;padding:6px 14px;min-height:36px;cursor:pointer}
