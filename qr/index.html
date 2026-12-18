@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KasScan plantnotitie</title>
+<meta name="claude:search" content="Mobiel formulier waarmee je in de kas een foto van een plant maakt of kiest, de plant en de plek noemt, kenmerken aantikt en een aantekening schrijft. Een tweede scherm toont een grote QR-code die naar het formulier leidt. De app onthoudt je naam op dit toestel en toont je eerdere notities. Donkergroene kop, witte kaarten, tomaatrode accenten.">
+<link rel="stylesheet" href="stijl.css">
+</head>
+<body>
+<header class="kop">
+  <a class="merk" href="#formulier">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V11M12 11C12 6 8 4 4 4c0 5 3 7 8 7Zm0 3c0-4 3-7 8-7 0 4-3 7-8 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    KasScan
+  </a>
+  <nav aria-label="Schermen">
+    <a href="#formulier" data-route="formulier">Notitie</a>
+    <a href="#qr" data-route="qr">QR-code</a>
+  </nav>
+</header>
+
+<main id="scherm-formulier" class="scherm">
+  <div class="raster">
+    <section class="paneel">
+      <h1>Plantnotitie</h1>
+      <p class="sub">Foto en aantekening van één plant, direct vanuit de kas.</p>
+
+      <form id="notitieform" novalidate>
+        <div id="wie" class="wie"></div>
+
+        <label class="fotovak" id="fotovak">
+          <input type="file" id="foto" name="foto" accept="image/*" capture="environment">
+          <span class="fotoleeg" id="fotoleeg">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            <strong>Maak of kies een foto</strong>
+            <span>Hele plant of het blad dat opvalt</span>
+          </span>
+          <img id="voorbeeld" class="voorbeeld" alt="Gekozen foto" hidden>
+          <span id="fotowissel" class="fotowissel" hidden>Andere foto</span>
+        </label>
+
+        <div class="tweeluik">
+          <label>Plant
+            <input type="text" id="plant" name="plant" list="plantlijst" placeholder="Tomaat rij 14 plant 3" autocomplete="off">
+          </label>
+          <label><span>Plek <span class="optie">optioneel</span></span>
+            <input type="text" id="positie" name="positie" placeholder="KAP2-RIJ14-VAK3" autocomplete="off" autocapitalize="characters">
+          </label>
+        </div>
+        <datalist id="plantlijst"></datalist>
+
+        <fieldset class="kenmerken">
+          <legend>Wat zie je?</legend>
+          <div id="chips" class="chips"></div>
+        </fieldset>
+
+        <label>Aantekening
+          <textarea id="notitie" name="notitie" rows="4" placeholder="Bijv. onderste bladeren geel aan de randen, vruchten zetten goed."></textarea>
+        </label>
+
+        <p id="fout" class="fout" role="alert" hidden></p>
+        <button type="submit" class="knop">Notitie opslaan</button>
+      </form>
+
+      <section id="bevestiging" class="bevestiging" hidden aria-live="polite"></section>
+    </section>
+
+    <aside class="paneel lijstpaneel">
+      <h2>Mijn notities op dit toestel</h2>
+      <div id="lijst"></div>
+    </aside>
+  </div>
+  <p class="voetnoot">Mockup voor Agentic Growing. Notities blijven in deze browser; in KasScan gaan ze naar de wachtrij en het plantdossier.</p>
+</main>
+
+<main id="scherm-qr" class="scherm poster" hidden>
+  <div class="posterinhoud">
+    <div class="postertekst">
+      <h1>Scan en maak een plantnotitie</h1>
+      <p>Richt je telefooncamera op de code. Je komt direct in het formulier: foto, plant, aantekening, klaar.</p>
+      <ol class="stappen">
+        <li><b>1</b>Scan de code</li>
+        <li><b>2</b>Maak een foto</li>
+        <li><b>3</b>Schrijf wat je ziet</li>
+        <li><b>4</b>Naar het plantdossier</li>
+      </ol>
+    </div>
+    <figure class="qrkaart">
+      <div id="qrcode" class="qrcode"></div>
+      <figcaption id="qrurl" class="qrurl"></figcaption>
+      <button type="button" id="kopieer" class="knop licht">Kopieer link</button>
+    </figure>
+  </div>
+  <div class="doelkeuze">
+    <span>Code verwijst naar</span>
+    <div class="segment" role="group" aria-label="Doel van de QR-code">
+      <button type="button" id="doel-app" aria-pressed="true">app.agenticlearning.eu</button>
+      <button type="button" id="doel-eigen-knop" aria-pressed="false">Eigen link</button>
+    </div>
+    <input type="url" id="doel-eigen" placeholder="https://..." aria-label="Eigen link voor de QR-code" hidden>
+  </div>
+</main>
+
+<div id="toast" class="toast" role="status" hidden></div>
+
+<script src="qrcode.js"></script>
+<script src="app.js"></script>
+<script type="module" src="herstel.js"></script>
+</body>
+</html>
