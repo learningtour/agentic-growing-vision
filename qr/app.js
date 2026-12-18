@@ -2,8 +2,7 @@
    Geen inline scripts of stijlen, zodat de pagina ook onder een strikte CSP draait
    (script-src 'self'; style-src 'self'; img-src 'self' data:). */
 {
-  const APP_URL = "https://app.agenticlearning.eu/agenticgrowing/qr";
-  const DEMO_URL = "https://claude.ai/artifact/JXX6yy7HeoVgNU2c4ZRSQL"; // deze mockup als artifact
+  const APP_URL = "https://app.agenticlearning.eu/agenticgrowing/qr/";
   const SLEUTEL = { toestel: "kasscan.toestel", notities: "kasscan.notities", doel: "kasscan.qrdoel" };
   const KENMERKEN = [
     ["gezond", "Gezond", false],
@@ -202,9 +201,11 @@
   }
 
   /* ---------- QR-scherm ---------- */
-  let doel = lees(SLEUTEL.doel, { soort: "app", eigen: DEMO_URL });
+  let doel = lees(SLEUTEL.doel, { soort: "app", eigen: "" });
   const geldig = (u) => /^https?:\/\/\S+$/i.test(u);
-  function huidigeUrl() { return doel.soort === "eigen" && geldig(doel.eigen) ? doel.eigen : APP_URL; }
+  function huidigeUrl() {
+    return doel.soort === "eigen" && geldig(doel.eigen) ? doel.eigen : APP_URL;
+  }
 
   function tekenQr() {
     const url = huidigeUrl();
@@ -220,7 +221,7 @@
     $("doel-eigen-knop").setAttribute("aria-pressed", String(doel.soort === "eigen"));
     $("doel-eigen").hidden = doel.soort !== "eigen";
   }
-  $("doel-eigen").value = doel.eigen || DEMO_URL;
+  $("doel-eigen").value = doel.eigen || "";
   $("doel-app").addEventListener("click", () => { doel.soort = "app"; schrijf(SLEUTEL.doel, doel); tekenQr(); });
   $("doel-eigen-knop").addEventListener("click", () => { doel.soort = "eigen"; schrijf(SLEUTEL.doel, doel); tekenQr(); $("doel-eigen").focus(); });
   $("doel-eigen").addEventListener("input", (e) => { doel.eigen = e.target.value.trim(); schrijf(SLEUTEL.doel, doel); tekenQr(); });

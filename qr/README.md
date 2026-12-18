@@ -11,7 +11,7 @@ Het formulier leest ook `?plant=` en `?positie=` uit de link, bijvoorbeeld `.../
 
 ## Online zetten
 
-Upload de inhoud van deze map, met de submap `fonts/`, naar `/agenticgrowing/qr/` op de webserver. Een build-stap is niet nodig.
+Upload de inhoud van deze map, met de submap `fonts/`, naar `/agenticgrowing/qr/` op de webserver, naast de bestaande map `simulator/`. Een build-stap is niet nodig.
 
 De pagina laadt niets van buiten (lettertype en QR-bibliotheek staan erbij) en gebruikt geen inline scripts of inline stijlen. Daardoor werkt ze onder de bestaande CSP van app.agenticlearning.eu (`script-src 'self'; style-src 'self'; img-src 'self' data:`). Foto's worden als `data:`-URL getoond, omdat `blob:` daar niet is toegestaan.
 
